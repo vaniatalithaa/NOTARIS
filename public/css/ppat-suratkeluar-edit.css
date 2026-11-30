@@ -1,0 +1,791 @@
+/* =========================================================
+   PPAT EDIT SURAT KELUAR
+   ========================================================= */
+
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   WRAPPER
+   ========================================================= */
+
+.ppat-suratkeluar-edit-wrapper {
+    width: 100%;
+    min-height: 100vh;
+
+    background: #f4f7fb;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   SIDEBAR FIXED
+   ========================================================= */
+
+.ppat-suratkeluar-edit-sidebar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 320px;
+    height: 100vh;
+
+    min-width: 320px;
+    min-height: 100vh;
+
+    padding: 30px 18px;
+
+    background: #0d3563;
+
+    color: #ffffff;
+
+    box-sizing: border-box;
+
+    /*
+     * Sidebar tidak ikut scroll
+     */
+    overflow: hidden;
+
+    /*
+     * Selalu berada di atas content
+     */
+    z-index: 1000;
+}
+
+
+/* =========================================================
+   SIDEBAR HEADER
+   ========================================================= */
+
+.ppat-suratkeluar-edit-sidebar-header {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.ppat-suratkeluar-edit-logo-box {
+    width: 116px;
+    height: 116px;
+
+    margin: 0 auto 20px;
+
+    border: 2px solid #ffffff;
+
+    border-radius: 18px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+.ppat-suratkeluar-edit-logo-box img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   NAMA KANTOR
+   ========================================================= */
+
+.ppat-suratkeluar-edit-sidebar-header h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 26px;
+
+    line-height: 1.25;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   NAMA PPAT
+   ========================================================= */
+
+.ppat-suratkeluar-edit-sidebar-header p {
+    margin: 18px 0 0;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.ppat-suratkeluar-edit-menu {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+/* =========================================================
+   MENU LINK
+   ========================================================= */
+
+.ppat-suratkeluar-edit-menu a {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 15px 20px;
+
+    border-radius: 12px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    box-sizing: border-box;
+
+    transition: 0.2s ease;
+}
+
+
+.ppat-suratkeluar-edit-menu a:hover {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+
+/* =========================================================
+   MENU AKTIF
+   ========================================================= */
+
+.ppat-suratkeluar-edit-menu a.active {
+    background: #4797dc;
+}
+
+
+/* =========================================================
+   ICON MENU
+   ========================================================= */
+
+.ppat-suratkeluar-edit-menu a i {
+    width: 28px;
+
+    min-width: 28px;
+
+    text-align: center;
+
+    font-size: 21px;
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.ppat-suratkeluar-edit-content {
+    /*
+     * Karena sidebar fixed 320px,
+     * content harus digeser 320px.
+     */
+    margin-left: 320px;
+
+    width: calc(100% - 320px);
+
+    min-height: 100vh;
+
+    padding: 35px 45px;
+
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.ppat-suratkeluar-edit-header {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+.ppat-suratkeluar-edit-header h1 {
+    margin: 0;
+
+    color: #164579;
+
+    font-size: 36px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.ppat-suratkeluar-edit-card {
+    width: 100%;
+
+    max-width: 1120px;
+
+    margin: 0 auto;
+
+    padding: 40px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.06);
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   FORM GROUP
+   ========================================================= */
+
+.ppat-suratkeluar-edit-form-group {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.ppat-suratkeluar-edit-form-group label {
+    margin-bottom: 10px;
+
+    color: #164579;
+
+    font-size: 17px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   INPUT & SELECT
+   ========================================================= */
+
+.ppat-suratkeluar-edit-form-group input,
+.ppat-suratkeluar-edit-form-group select {
+    width: 100%;
+
+    height: 52px;
+
+    padding: 0 15px;
+
+    border: 1px solid #d7dee8;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #333333;
+
+    font-size: 16px;
+
+    font-family: inherit;
+
+    box-sizing: border-box;
+
+    transition: 0.2s ease;
+}
+
+
+/* =========================================================
+   INPUT FOCUS
+   ========================================================= */
+
+.ppat-suratkeluar-edit-form-group input:focus,
+.ppat-suratkeluar-edit-form-group select:focus {
+    border-color: #3d91dc;
+
+    box-shadow:
+        0 0 0 3px rgba(61, 145, 220, 0.12);
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+   ========================================================= */
+
+.ppat-suratkeluar-edit-form-group input::placeholder {
+    color: #8c98a8;
+}
+
+
+/* =========================================================
+   SELECT
+   ========================================================= */
+
+.ppat-suratkeluar-edit-form-group select {
+    cursor: pointer;
+
+    appearance: auto;
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.ppat-suratkeluar-edit-error {
+    margin-top: 6px;
+
+    color: #dc3545;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   BUTTON AREA
+   ========================================================= */
+
+.ppat-suratkeluar-edit-actions {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 18px;
+
+    margin-top: 10px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BUTTON KEMBALI
+   ========================================================= */
+
+.ppat-suratkeluar-edit-btn-kembali {
+    width: 260px;
+
+    height: 58px;
+
+    min-width: 260px;
+
+    flex: 0 0 260px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 0;
+
+    margin: 0;
+
+    background: #d2d7df;
+
+    color: #111827;
+
+    border: none;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    box-sizing: border-box;
+
+    transition: 0.2s ease;
+}
+
+
+.ppat-suratkeluar-edit-btn-kembali:hover {
+    background: #c3c9d2;
+
+    color: #111827;
+}
+
+
+/* =========================================================
+   BUTTON SIMPAN PERUBAHAN
+   ========================================================= */
+
+.ppat-suratkeluar-edit-btn-simpan {
+    width: 300px;
+
+    height: 58px;
+
+    min-width: 300px;
+
+    flex: 0 0 300px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 0;
+
+    margin: 0;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #214c82;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    transition: 0.2s ease;
+}
+
+
+.ppat-suratkeluar-edit-btn-simpan:hover {
+    background: #173d6c;
+}
+
+
+.ppat-suratkeluar-edit-btn-simpan i {
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   MEMASTIKAN KEDUA BUTTON SEJAJAR
+   ========================================================= */
+
+.ppat-suratkeluar-edit-actions
+.ppat-suratkeluar-edit-btn-kembali,
+
+.ppat-suratkeluar-edit-actions
+.ppat-suratkeluar-edit-btn-simpan {
+    align-self: center;
+
+    vertical-align: middle;
+}
+
+
+/* =========================================================
+   SIDEBAR TETAP DI TEMPAT SAAT SCROLL
+   ========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   DESKTOP BESAR
+   ========================================================= */
+
+@media (min-width: 1201px) {
+
+    .ppat-suratkeluar-edit-sidebar {
+        width: 320px;
+
+        min-width: 320px;
+    }
+
+
+    .ppat-suratkeluar-edit-content {
+        margin-left: 320px;
+
+        width: calc(100% - 320px);
+    }
+
+}
+
+
+/* =========================================================
+   LAPTOP
+   ========================================================= */
+
+@media (max-width: 1200px) and (min-width: 1001px) {
+
+    .ppat-suratkeluar-edit-sidebar {
+        width: 280px;
+
+        min-width: 280px;
+    }
+
+
+    .ppat-suratkeluar-edit-content {
+        margin-left: 280px;
+
+        width: calc(100% - 280px);
+
+        padding: 30px;
+    }
+
+
+    .ppat-suratkeluar-edit-card {
+        padding: 35px 30px;
+    }
+
+
+    .ppat-suratkeluar-edit-btn-kembali {
+        width: 220px;
+
+        min-width: 220px;
+
+        flex-basis: 220px;
+    }
+
+
+    .ppat-suratkeluar-edit-btn-simpan {
+        width: 260px;
+
+        min-width: 260px;
+
+        flex-basis: 260px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) and (min-width: 769px) {
+
+    .ppat-suratkeluar-edit-sidebar {
+        width: 250px;
+
+        min-width: 250px;
+
+        padding: 25px 15px;
+    }
+
+
+    .ppat-suratkeluar-edit-content {
+        margin-left: 250px;
+
+        width: calc(100% - 250px);
+
+        padding: 30px 25px;
+    }
+
+
+    .ppat-suratkeluar-edit-card {
+        padding: 30px 25px;
+    }
+
+
+    .ppat-suratkeluar-edit-header h1 {
+        font-size: 32px;
+    }
+
+
+    .ppat-suratkeluar-edit-btn-kembali {
+        width: 210px;
+
+        min-width: 210px;
+
+        flex-basis: 210px;
+    }
+
+
+    .ppat-suratkeluar-edit-btn-simpan {
+        width: 250px;
+
+        min-width: 250px;
+
+        flex-basis: 250px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /*
+     * Pada HP sidebar tidak lagi fixed.
+     * Sidebar berada di atas content.
+     */
+
+    .ppat-suratkeluar-edit-sidebar {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        width: 100%;
+        height: auto;
+
+        min-width: 100%;
+        min-height: auto;
+
+        padding: 25px 18px;
+
+        overflow: visible;
+    }
+
+
+    .ppat-suratkeluar-edit-content {
+        margin-left: 0;
+
+        width: 100%;
+
+        min-height: auto;
+
+        padding: 25px 20px;
+    }
+
+
+    .ppat-suratkeluar-edit-header {
+        margin-bottom: 25px;
+    }
+
+
+    .ppat-suratkeluar-edit-header h1 {
+        font-size: 30px;
+    }
+
+
+    .ppat-suratkeluar-edit-card {
+        padding: 30px 25px;
+
+        border-radius: 16px;
+    }
+
+
+    /*
+     * Button dibuat vertikal di HP
+     */
+
+    .ppat-suratkeluar-edit-actions {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 12px;
+    }
+
+
+    .ppat-suratkeluar-edit-btn-kembali,
+    .ppat-suratkeluar-edit-btn-simpan {
+
+        width: 100%;
+
+        min-width: 100%;
+
+        flex: 0 0 auto;
+    }
+
+}
+
+
+/* =========================================================
+   HP KECIL
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .ppat-suratkeluar-edit-content {
+        padding: 20px 15px;
+    }
+
+
+    .ppat-suratkeluar-edit-card {
+        padding: 25px 18px;
+    }
+
+
+    .ppat-suratkeluar-edit-header h1 {
+        font-size: 26px;
+    }
+
+
+    .ppat-suratkeluar-edit-form-group label {
+        font-size: 16px;
+    }
+
+
+    .ppat-suratkeluar-edit-form-group input,
+    .ppat-suratkeluar-edit-form-group select {
+        height: 50px;
+
+        font-size: 15px;
+    }
+
+}

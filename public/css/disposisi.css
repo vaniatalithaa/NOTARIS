@@ -1,0 +1,965 @@
+/* =========================================================
+   FIX TOTAL HALAMAN DISPOSISI
+   ========================================================= */
+
+/* RESET KHUSUS HALAMAN DISPOSISI */
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #f4f7fb !important;
+    display: block !important;
+    min-height: 100vh !important;
+    overflow-x: hidden !important;
+}
+
+
+/* =========================================================
+   LAYOUT UTAMA
+   ========================================================= */
+
+.disposisi-layout {
+    width: 100% !important;
+    min-height: 100vh !important;
+
+    display: flex !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: #f4f7fb !important;
+}
+
+
+/* =========================================================
+   DISPOSISI - SIDEBAR COMPACT
+   ========================================================= */
+
+.disposisi-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    /* PERKECIL LEBAR SIDEBAR */
+    width: 300px;
+    height: 100vh;
+
+    padding: 15px 16px;
+
+    box-sizing: border-box;
+
+    background: #0b3564;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    z-index: 1000;
+}
+
+
+/* SCROLLBAR */
+.disposisi-sidebar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.disposisi-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.disposisi-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.25);
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.disposisi-sidebar .logo {
+    width: 100%;
+
+    margin: 0 0 25px 0;
+    padding: 0;
+
+    text-align: center;
+}
+
+
+/* KOTAK LOGO */
+.disposisi-sidebar .logo img {
+    width: 120px;
+    height: 120px;
+
+    display: block;
+
+    margin: 0 auto 18px auto;
+
+    object-fit: contain;
+
+    border: 2px solid #dce6f2;
+    border-radius: 15px;
+
+    box-sizing: border-box;
+}
+
+
+/* KANTOR NOTARIS */
+.disposisi-sidebar .logo h3 {
+    margin: 0 0 14px 0;
+
+    color: #ffffff;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 24px;
+    line-height: 1.25;
+
+    font-weight: 700;
+
+    text-align: center;
+}
+
+
+/* NAMA NOTARIS */
+.disposisi-sidebar .logo small {
+    display: block;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 16px;
+    line-height: 1.55;
+
+    font-weight: 400;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu {
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+
+/* ITEM */
+.disposisi-sidebar .sidebar-menu li {
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+
+/* LINK */
+.disposisi-sidebar .sidebar-menu li a {
+    width: 100%;
+    height: 58px;
+
+    padding: 0 18px;
+
+    margin: 0;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    border-radius: 13px;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* FONT DIPERKECIL */
+    font-size: 18px;
+
+    line-height: 1;
+
+    font-weight: 400;
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+
+/* ICON */
+.disposisi-sidebar .sidebar-menu li a i {
+    width: 28px;
+    min-width: 28px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    /* ICON DIPERKECIL */
+    font-size: 22px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   MENU AKTIF
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li.active a {
+    background: #438fd4;
+
+    color: #ffffff;
+}
+
+.disposisi-sidebar .sidebar-menu li.active a i {
+    color: #ffffff;
+}
+
+
+/* HOVER */
+.disposisi-sidebar .sidebar-menu li a:hover {
+    background: rgba(67, 143, 212, 0.25);
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.disposisi-content {
+    margin-left: 300px;
+
+    width: calc(100% - 300px);
+
+    min-height: 100vh;
+
+    padding: 30px 35px 50px;
+
+    box-sizing: border-box;
+
+    background: #f4f7fb;
+}
+
+/* =========================================================
+   ACTIVE MENU DISPOSISI
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li.active > a {
+    background: #438fd4 !important;
+    color: #ffffff !important;
+
+    border-radius: 13px;
+
+    width: 100%;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 18px;
+
+    box-sizing: border-box;
+}
+
+
+/* ICON MENU AKTIF */
+.disposisi-sidebar .sidebar-menu li.active > a i {
+    color: #ffffff !important;
+}
+
+
+/* TEKS MENU AKTIF */
+.disposisi-sidebar .sidebar-menu li.active > a span {
+    color: #ffffff !important;
+}
+
+
+/* HILANGKAN WARNA AKTIF LAMA */
+.disposisi-sidebar .sidebar-menu li.active {
+    background: transparent !important;
+}
+
+
+/* HOVER MENU */
+.disposisi-sidebar .sidebar-menu li a:hover {
+    background: rgba(67, 143, 212, 0.25);
+}
+
+
+/* HOVER TETAP BIRU TERANG UNTUK MENU AKTIF */
+.disposisi-sidebar .sidebar-menu li.active > a:hover {
+    background: #438fd4 !important;
+}
+
+/* =========================================================
+   WARNA SIDEBAR DISPOSISI
+   SAMAKAN DENGAN SIDEBAR SURAT KELUAR
+   ========================================================= */
+
+.disposisi-sidebar {
+    background: #082B55 !important;
+}
+
+
+/* MENU BIASA */
+.disposisi-sidebar .sidebar-menu li a {
+    background: transparent !important;
+    color: #ffffff !important;
+}
+
+.disposisi-sidebar .sidebar-menu li a i,
+.disposisi-sidebar .sidebar-menu li a span {
+    color: #ffffff !important;
+}
+
+
+/* MENU DISPOSISI YANG AKTIF */
+.disposisi-sidebar .sidebar-menu li.active > a {
+    background: #438FD4 !important;
+    color: #ffffff !important;
+
+    border-radius: 13px;
+}
+
+
+/* ICON MENU AKTIF */
+.disposisi-sidebar .sidebar-menu li.active > a i {
+    color: #ffffff !important;
+}
+
+
+/* TEKS MENU AKTIF */
+.disposisi-sidebar .sidebar-menu li.active > a span {
+    color: #ffffff !important;
+}
+
+
+/* HOVER MENU BIASA */
+.disposisi-sidebar .sidebar-menu li a:hover {
+    background: rgba(67, 143, 212, 0.20) !important;
+}
+
+
+/* HOVER MENU AKTIF TETAP BIRU */
+.disposisi-sidebar .sidebar-menu li.active > a:hover {
+    background: #438FD4 !important;
+}
+
+/* =========================================================
+   FIX SIDEBAR DISPOSISI
+   SAMAKAN DENGAN SIDEBAR SURAT KELUAR
+   ========================================================= */
+
+/* SIDEBAR UTAMA */
+.disposisi-sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+
+    width: 346px !important;
+    min-width: 346px !important;
+    max-width: 346px !important;
+
+    height: 100vh !important;
+
+    background: #0b2d57 !important;
+
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+
+    z-index: 1000 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   LOGO / HEADER
+   ========================================================= */
+
+.disposisi-sidebar .logo {
+    width: 100% !important;
+
+    padding-top: 28px !important;
+
+    margin: 0 !important;
+
+    text-align: center !important;
+}
+
+
+/* LOGO */
+.disposisi-sidebar .logo img {
+    width: 135px !important;
+    height: 135px !important;
+
+    display: block !important;
+
+    margin: 0 auto 24px !important;
+
+    object-fit: contain !important;
+
+    border: 2px solid #d7e2ef !important;
+    border-radius: 16px !important;
+}
+
+
+/* =========================================================
+   NAMA KANTOR
+   ========================================================= */
+
+.disposisi-sidebar .logo h3 {
+    margin: 0 0 24px !important;
+
+    padding: 0 !important;
+
+    color: #ffffff !important;
+
+    font-size: 30px !important;
+    font-weight: 700 !important;
+
+    line-height: 1.2 !important;
+
+    text-align: center !important;
+}
+
+
+/* =========================================================
+   NAMA NOTARIS
+   ========================================================= */
+
+.disposisi-sidebar .logo small {
+    display: block !important;
+
+    margin: 0 !important;
+
+    color: #ffffff !important;
+
+    font-size: 20px !important;
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    text-align: center !important;
+}
+
+
+/* =========================================================
+   MENU SIDEBAR
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu {
+    margin: 45px 0 0 !important;
+
+    padding: 0 22px !important;
+
+    list-style: none !important;
+}
+
+
+/* =========================================================
+   ITEM MENU
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li {
+    margin: 0 0 7px !important;
+
+    padding: 0 !important;
+
+    list-style: none !important;
+}
+
+
+/* =========================================================
+   LINK MENU
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li a {
+    width: 100% !important;
+
+    height: 68px !important;
+
+    padding: 0 25px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    gap: 0 !important;
+
+    border-radius: 20px !important;
+
+    background: transparent !important;
+
+    color: #ffffff !important;
+
+    text-decoration: none !important;
+
+    font-size: 20px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1 !important;
+
+    box-sizing: border-box !important;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease !important;
+}
+
+
+/* =========================================================
+   ICON
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li a i {
+    width: 30px !important;
+
+    min-width: 30px !important;
+
+    margin-right: 25px !important;
+
+    color: #ffffff !important;
+
+    font-size: 23px !important;
+
+    text-align: center !important;
+
+    line-height: 1 !important;
+}
+
+
+/* =========================================================
+   TEXT MENU
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li a span {
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    color: #ffffff !important;
+
+    font-size: 20px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1 !important;
+
+    white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   HOVER
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li a:hover {
+    background: rgba(67, 143, 211, 0.25) !important;
+
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   MENU AKTIF - DISPOSISI
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li.active a {
+    background: #438fd3 !important;
+
+    color: #ffffff !important;
+
+    border-radius: 20px !important;
+}
+
+
+/* ICON AKTIF */
+.disposisi-sidebar .sidebar-menu li.active a i {
+    color: #ffffff !important;
+}
+
+
+/* TEXT AKTIF */
+.disposisi-sidebar .sidebar-menu li.active a span {
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.disposisi-sidebar::-webkit-scrollbar {
+    width: 5px !important;
+}
+
+.disposisi-sidebar::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+.disposisi-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25) !important;
+
+    border-radius: 10px !important;
+}
+
+
+/* =========================================================
+   KONTEN DISPOSISI
+   ========================================================= */
+
+.disposisi-content {
+    margin-left: 346px !important;
+
+    width: calc(100% - 346px) !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .disposisi-sidebar {
+        width: 346px !important;
+        min-width: 346px !important;
+        max-width: 346px !important;
+    }
+
+    .disposisi-content {
+        margin-left: 346px !important;
+
+        width: calc(100% - 346px) !important;
+    }
+}
+
+/* =========================================================
+   FINAL FIX SIDEBAR DISPOSISI
+   ========================================================= */
+
+.disposisi-sidebar {
+    width: 280px !important;
+    min-width: 280px !important;
+    max-width: 280px !important;
+}
+
+.disposisi-content {
+    margin-left: 280px !important;
+    width: calc(100% - 280px) !important;
+}
+
+
+/* JUDUL */
+.disposisi-sidebar .logo h3 {
+    font-size: 22px !important;
+    line-height: 1.25 !important;
+    margin-bottom: 15px !important;
+}
+
+
+/* NAMA NOTARIS */
+.disposisi-sidebar .logo small {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+
+
+/* MENU */
+.disposisi-sidebar .sidebar-menu {
+    margin-top: 32px !important;
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+}
+
+
+/* ITEM MENU */
+.disposisi-sidebar .sidebar-menu li {
+    margin-bottom: 3px !important;
+}
+
+
+/* TOMBOL MENU */
+.disposisi-sidebar .sidebar-menu li a {
+    height: 56px !important;
+
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+
+    border-radius: 14px !important;
+
+    font-size: 15px !important;
+}
+
+
+/* ICON */
+.disposisi-sidebar .sidebar-menu li a i {
+    width: 26px !important;
+    min-width: 26px !important;
+
+    margin-right: 15px !important;
+
+    font-size: 19px !important;
+}
+
+
+/* TEXT */
+.disposisi-sidebar .sidebar-menu li a span {
+    font-size: 15px !important;
+}
+
+
+/* MENU AKTIF */
+.disposisi-sidebar .sidebar-menu li.active a {
+    height: 56px !important;
+    border-radius: 14px !important;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+
+    .disposisi-sidebar {
+        width: 280px !important;
+        min-width: 280px !important;
+        max-width: 280px !important;
+    }
+
+    .disposisi-content {
+        margin-left: 280px !important;
+        width: calc(100% - 280px) !important;
+    }
+}
+
+/* =========================================================
+   FINAL COMPACT SIDEBAR DISPOSISI
+   - Menu lebih ke kiri
+   - Jarak atas/bawah dipersempit
+   - Font tetap kecil
+   - Tombol aktif lebih compact
+   ========================================================= */
+
+
+/* SIDEBAR */
+.disposisi-sidebar {
+    width: 280px !important;
+    min-width: 280px !important;
+    max-width: 280px !important;
+
+    padding: 15px 8px !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.disposisi-sidebar .logo {
+    width: 100% !important;
+
+    margin: 0 0 15px !important;
+
+    padding-top: 10px !important;
+
+    text-align: center !important;
+}
+
+
+.disposisi-sidebar .logo img {
+    width: 110px !important;
+    height: 110px !important;
+
+    margin: 0 auto 15px !important;
+}
+
+
+/* =========================================================
+   JUDUL
+   ========================================================= */
+
+.disposisi-sidebar .logo h3 {
+    font-size: 22px !important;
+
+    line-height: 1.2 !important;
+
+    margin: 0 0 12px !important;
+}
+
+
+/* =========================================================
+   NAMA NOTARIS
+   ========================================================= */
+
+.disposisi-sidebar .logo small {
+    font-size: 15px !important;
+
+    line-height: 1.4 !important;
+}
+
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu {
+    width: 100% !important;
+
+    margin-top: 25px !important;
+
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   ITEM MENU
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li {
+    width: 100% !important;
+
+    margin-bottom: 0 !important;
+
+    padding: 0 !important;
+}
+
+
+/* =========================================================
+   LINK MENU
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li a {
+    width: 100% !important;
+
+    height: 50px !important;
+    min-height: 50px !important;
+
+    padding: 0 12px !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    gap: 0 !important;
+
+    border-radius: 14px !important;
+
+    font-size: 15px !important;
+
+    line-height: 1 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   ICON
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li a i {
+    width: 25px !important;
+    min-width: 25px !important;
+
+    margin-right: 13px !important;
+
+    font-size: 19px !important;
+
+    text-align: center !important;
+}
+
+
+/* =========================================================
+   TEXT
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li a span {
+    font-size: 15px !important;
+
+    line-height: 1 !important;
+
+    white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   MENU AKTIF
+   ========================================================= */
+
+.disposisi-sidebar .sidebar-menu li.active > a {
+    width: 100% !important;
+
+    height: 50px !important;
+
+    padding: 0 12px !important;
+
+    border-radius: 14px !important;
+
+    background: #438fd4 !important;
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.disposisi-content {
+    margin-left: 280px !important;
+
+    width: calc(100% - 280px) !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .disposisi-sidebar {
+        width: 280px !important;
+        min-width: 280px !important;
+        max-width: 280px !important;
+
+        padding: 15px 8px !important;
+    }
+
+    .disposisi-content {
+        margin-left: 280px !important;
+
+        width: calc(100% - 280px) !important;
+    }
+}

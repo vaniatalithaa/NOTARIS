@@ -1,0 +1,925 @@
+/* =========================================================
+   DASHBOARD NOTARIS
+   CSS BARU - STANDALONE
+   ========================================================= */
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #173b67;
+}
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.notaris-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f4f7fb;
+}
+
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+.notaris-sidebar {
+    position: fixed;
+
+    left: 0;
+    top: 0;
+
+    width: 260px;
+    height: 100vh;
+
+    background: linear-gradient(
+        180deg,
+        #071d3d 0%,
+        #092d58 100%
+    );
+
+    color: white;
+
+    padding: 28px 18px;
+
+    overflow-y: auto;
+
+    z-index: 1000;
+}
+
+
+/* =========================================================
+   LOGO SIDEBAR
+   ========================================================= */
+
+.sidebar-logo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+
+/* LOGO */
+.logo-box {
+    width: 105px;
+    height: 105px;
+
+    margin: 0 auto 18px;
+
+    border: 2px solid rgba(255,255,255,0.8);
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255,255,255,0.04);
+}
+
+.logo-box i {
+    font-size: 42px;
+    color: #ffffff;
+}
+
+
+/* NAMA KANTOR */
+.sidebar-logo h2 {
+    color: #ffffff;
+
+    font-size: 20px;
+
+    line-height: 1.35;
+
+    margin-bottom: 14px;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* NAMA NOTARIS */
+.sidebar-logo p {
+    color: #d7e2f0;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.sidebar-menu {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+/* LINK MENU */
+.menu-item {
+    width: 100%;
+
+    min-height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 13px 16px;
+
+    border-radius: 11px;
+
+    text-decoration: none;
+
+    color: #eef5ff;
+
+    font-size: 15px;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* ICON MENU */
+.menu-item i {
+    width: 23px;
+
+    text-align: center;
+
+    font-size: 17px;
+
+    color: #ffffff;
+}
+
+
+/* HOVER */
+.menu-item:hover {
+    background: rgba(255,255,255,0.10);
+
+    transform: translateX(3px);
+}
+
+
+/* ACTIVE */
+.menu-item.active {
+    background: #3d7fc4;
+
+    color: white;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.18);
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.notaris-content {
+    margin-left: 260px;
+
+    min-height: 100vh;
+
+    padding: 28px 32px 45px;
+
+    background: #f4f7fb;
+}
+
+
+/* =========================================================
+   TOPBAR
+   ========================================================= */
+
+.topbar {
+    width: 100%;
+
+    min-height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+
+/* LEFT */
+.topbar-left {
+    display: flex;
+
+    align-items: center;
+}
+
+
+/* RIGHT */
+.topbar-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   MENU BUTTON
+   ========================================================= */
+
+.menu-button {
+    width: 42px;
+    height: 42px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: transparent;
+
+    color: #174a7c;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.menu-button:hover {
+    background: #e8eef7;
+}
+
+
+/* =========================================================
+   NOTIFICATION
+   ========================================================= */
+
+.notification {
+    position: relative;
+}
+
+.notification-panel {
+    position: absolute;
+    z-index: 2000;
+    top: 48px;
+    right: 0;
+    width: min(340px, 84vw);
+    padding: 10px;
+    border: 1px solid #e3eaf3;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(13,45,83,.18);
+}
+
+.notification-panel > strong { display: block; padding: 8px 10px; color: #173c6b; }
+.notification-panel a { display: flex; gap: 10px; padding: 10px; border-radius: 8px; color: #34516f; text-decoration: none; font-size: 13px; }
+.notification-panel a:hover { background: #f2f7fd; }
+.notification-panel a > i { width: 20px; color: #2f7fca; }
+.notification-panel small { display: block; margin-top: 3px; color: #8a9aab; }
+.notification-panel p { margin: 8px 10px; color: #8090a2; font-size: 13px; }
+
+
+/* BUTTON */
+.notification-button {
+    position: relative;
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #174a7c;
+
+    font-size: 19px;
+
+    cursor: pointer;
+
+    border-radius: 9px;
+}
+
+.notification-button:hover {
+    background: #e8eef7;
+}
+
+
+/* BADGE */
+.notification-badge {
+    position: absolute;
+
+    top: 1px;
+    right: 0;
+
+    min-width: 19px;
+    height: 19px;
+
+    padding: 0 5px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #e53935;
+
+    color: white;
+
+    font-size: 11px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   ADMIN
+   ========================================================= */
+
+.admin-user {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #173c6b;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+.admin-user i {
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.dashboard-header {
+    display: flex;
+
+    justify-content: center;
+
+    text-align: center;
+
+    margin-bottom: 28px;
+}
+
+
+.dashboard-header h1 {
+    color: #123b69;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    margin-bottom: 7px;
+}
+
+
+.dashboard-header p {
+    color: #718096;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   STATISTICS
+   ========================================================= */
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+
+    margin-bottom: 24px;
+}
+
+
+/* CARD */
+.stat-card {
+    min-height: 145px;
+
+    background: white;
+
+    border-radius: 14px;
+
+    border: 1px solid #e8edf4;
+
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    box-shadow:
+        0 5px 18px rgba(20,50,90,0.07);
+}
+
+
+/* ICON */
+.stat-icon {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #21568e;
+
+    color: white;
+
+    font-size: 18px;
+}
+
+
+/* NUMBER */
+.stat-content h2 {
+    color: #123b69;
+
+    font-size: 27px;
+
+    line-height: 1;
+
+    margin-bottom: 5px;
+}
+
+
+/* LABEL */
+.stat-content p {
+    color: #728198;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   BOTTOM GRID
+   ========================================================= */
+
+.dashboard-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 2fr)
+        minmax(300px, 1fr);
+
+    gap: 22px;
+
+    align-items: stretch;
+}
+
+
+/* =========================================================
+   DASHBOARD CARD
+   ========================================================= */
+
+.dashboard-card {
+    background: white;
+
+    border: 1px solid #e8edf4;
+
+    border-radius: 14px;
+
+    min-height: 315px;
+
+    box-shadow:
+        0 5px 18px rgba(20,50,90,0.07);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   CARD HEADER
+   ========================================================= */
+
+.card-header {
+    padding: 20px 22px;
+
+    border-bottom: 1px solid #edf1f6;
+}
+
+
+.card-header h3 {
+    color: #163d68;
+
+    font-size: 18px;
+
+    margin-bottom: 5px;
+}
+
+
+.card-header p {
+    color: #8794a7;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   CHART
+   ========================================================= */
+
+.chart-placeholder {
+    min-height: 235px;
+
+    margin: 20px;
+
+    border-radius: 10px;
+
+    background: #f7f9fc;
+
+    border: 1px dashed #dce4ee;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+.chart-icon {
+    width: 55px;
+    height: 55px;
+
+    margin-bottom: 12px;
+
+    border-radius: 50%;
+
+    background: #e8f0fa;
+
+    color: #24598f;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 22px;
+}
+
+
+.chart-placeholder h4 {
+    color: #4d6380;
+
+    font-size: 15px;
+
+    margin-bottom: 6px;
+}
+
+
+.chart-placeholder p {
+    color: #8a97a9;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   ACTIVITY
+   ========================================================= */
+
+.activity-list {
+    padding: 5px 20px;
+}
+
+
+.activity-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 17px 0;
+
+    border-bottom: 1px solid #edf1f6;
+}
+
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+
+/* ACTIVITY ICON */
+.activity-icon {
+    width: 40px;
+    height: 40px;
+
+    min-width: 40px;
+
+    border-radius: 9px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-size: 15px;
+}
+
+
+.activity-icon.blue {
+    background: #3978bd;
+}
+
+
+.activity-icon.green {
+    background: #27a66b;
+}
+
+
+.activity-icon.orange {
+    background: #e49a2f;
+}
+
+
+/* ACTIVITY TEXT */
+.activity-item strong {
+    display: block;
+
+    color: #244565;
+
+    font-size: 14px;
+
+    margin-bottom: 4px;
+}
+
+
+.activity-item span {
+    display: block;
+
+    color: #8794a7;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   SCROLLBAR SIDEBAR
+   ========================================================= */
+
+.notaris-sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.notaris-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.20);
+
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .notaris-sidebar {
+        position: relative;
+
+        width: 100%;
+
+        height: auto;
+
+        min-height: auto;
+    }
+
+    .notaris-content {
+        margin-left: 0;
+
+        padding: 22px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .notaris-content {
+        padding: 18px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 25px;
+    }
+
+    .topbar {
+        margin-bottom: 15px;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 25px;
+    }
+
+}
+
+/* =========================================================
+   FIX SIDEBAR MENU NOTARIS
+   ========================================================= */
+
+/* Sidebar menu */
+.notaris-sidebar .sidebar-menu,
+.sidebar-menu {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+}
+
+/* Jika menu menggunakan UL */
+.notaris-sidebar .sidebar-menu ul,
+.sidebar-menu ul {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+/* Hilangkan bullet */
+.notaris-sidebar .sidebar-menu li,
+.sidebar-menu li {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Semua link menu */
+.notaris-sidebar .sidebar-menu a,
+.sidebar-menu a,
+.notaris-sidebar .menu-item,
+.menu-item {
+    display: flex !important;
+    align-items: center !important;
+
+    width: 100% !important;
+    min-height: 64px !important;
+
+    box-sizing: border-box !important;
+
+    padding: 0 20px !important;
+    margin: 0 !important;
+
+    border-radius: 14px !important;
+
+    background: transparent !important;
+
+    color: #ffffff !important;
+
+    text-decoration: none !important;
+
+    font-size: 16px !important;
+    font-weight: 500 !important;
+
+    line-height: 1 !important;
+
+    transition: all 0.2s ease !important;
+}
+
+/* Icon */
+.notaris-sidebar .sidebar-menu a i,
+.sidebar-menu a i,
+.menu-item i {
+    width: 28px !important;
+    min-width: 28px !important;
+
+    margin-right: 14px !important;
+
+    text-align: center !important;
+
+    color: #ffffff !important;
+
+    font-size: 20px !important;
+}
+
+/* Tulisan menu */
+.notaris-sidebar .sidebar-menu a span,
+.sidebar-menu a span,
+.menu-item span {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+/* Hover */
+.notaris-sidebar .sidebar-menu a:hover,
+.sidebar-menu a:hover,
+.menu-item:hover {
+    background: rgba(255, 255, 255, 0.10) !important;
+    color: #ffffff !important;
+}
+
+/* Icon hover */
+.notaris-sidebar .sidebar-menu a:hover i,
+.sidebar-menu a:hover i {
+    color: #ffffff !important;
+}
+
+/* Menu aktif */
+.notaris-sidebar .sidebar-menu a.active,
+.sidebar-menu a.active,
+.menu-item.active {
+    background: #3d82c9 !important;
+    color: #ffffff !important;
+
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Icon menu aktif */
+.notaris-sidebar .sidebar-menu a.active i,
+.sidebar-menu a.active i {
+    color: #ffffff !important;
+}
+
+/* Text menu aktif */
+.notaris-sidebar .sidebar-menu a.active span,
+.sidebar-menu a.active span {
+    color: #ffffff !important;
+}
+
+/* Hilangkan style link bawaan browser */
+.notaris-sidebar a,
+.sidebar-menu a {
+    text-decoration: none !important;
+}
+
+/* Pastikan tidak ada bullet dari elemen apa pun */
+.notaris-sidebar *,
+.sidebar-menu * {
+    list-style: none !important;
+}

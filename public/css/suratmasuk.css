@@ -1,0 +1,594 @@
+/* =====================================================
+   SURAT MASUK - FORM TAMBAH
+   ===================================================== */
+
+.content {
+    min-width: 0;
+}
+
+/* Container form */
+.edit-container {
+    width: 100%;
+    max-width: 1150px;
+    margin: 45px auto 0;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px 32px 32px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =====================================================
+   GRID FORM
+   ===================================================== */
+
+.edit-form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 38px 22px;
+    width: 100%;
+}
+
+
+/* =====================================================
+   GROUP
+   ===================================================== */
+
+.edit-group {
+    width: 100%;
+    min-width: 0;
+}
+
+.edit-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #123f73;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+/* =====================================================
+   INPUT
+   ===================================================== */
+
+.edit-group input {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d6dce5;
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    color: #333;
+    font-size: 15px;
+
+    outline: none;
+}
+
+
+/* Placeholder */
+
+.edit-group input::placeholder {
+    color: #8a8f98;
+}
+
+
+/* Focus */
+
+.edit-group input:focus {
+    border-color: #3f8edb;
+    box-shadow: 0 0 0 2px rgba(63, 142, 219, 0.12);
+}
+
+
+/* =====================================================
+   ERROR
+   ===================================================== */
+
+.error-message {
+    display: block;
+    margin-top: 6px;
+    color: #dc3545;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   BUTTON
+   ===================================================== */
+
+.edit-button-box {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 16px;
+
+    margin-top: 35px;
+}
+
+
+/* Kembali */
+
+.edit-back-btn {
+    width: 220px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #d2d6dc;
+    color: #222;
+
+    border-radius: 11px;
+
+    text-decoration: none;
+    font-size: 17px;
+
+    transition: 0.2s;
+}
+
+.edit-back-btn:hover {
+    background: #c2c6cc;
+}
+
+
+/* Simpan */
+
+.edit-save-btn {
+    width: 220px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background: #1d477e;
+    color: white;
+
+    border: none;
+    border-radius: 11px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.edit-save-btn:hover {
+    background: #163962;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 1100px) {
+
+    .edit-form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .edit-container {
+        padding: 25px 20px;
+    }
+
+    .edit-form-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .edit-button-box {
+        flex-direction: column;
+    }
+
+    .edit-back-btn,
+    .edit-save-btn {
+        width: 100%;
+    }
+
+}
+
+/* =========================================================
+   SURAT MASUK - LAYOUT
+   ========================================================= */
+
+.surat-masuk-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    background: #f4f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #123d6b;
+}
+
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+.surat-masuk-page .sm-sidebar {
+    width: 278px;
+    min-width: 278px;
+    min-height: 100vh;
+    background: #082b55;
+    padding: 30px 18px 25px;
+    box-sizing: border-box;
+    color: white;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.surat-masuk-page .sm-logo {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.surat-masuk-page .sm-logo-box {
+    width: 108px;
+    height: 108px;
+    margin: 0 auto 20px;
+
+    border: 2px solid #dce7f3;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+}
+
+.surat-masuk-page .sm-logo-box i {
+    font-size: 58px;
+    color: white;
+}
+
+.surat-masuk-page .sm-logo h3 {
+    margin: 0 0 18px;
+
+    font-size: 24px;
+    line-height: 1.25;
+    font-weight: 700;
+
+    text-align: center;
+    color: white;
+}
+
+.surat-masuk-page .sm-logo small {
+    display: block;
+
+    font-size: 17px;
+    line-height: 1.6;
+
+    color: #d9e3ef;
+    text-align: center;
+}
+
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.surat-masuk-page .sm-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.surat-masuk-page .sm-menu li {
+    list-style: none;
+    margin: 0 0 8px;
+    padding: 0;
+}
+
+.surat-masuk-page .sm-menu li a {
+    width: 100%;
+    min-height: 54px;
+
+    padding: 0 18px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    text-decoration: none;
+    color: white;
+
+    border-radius: 15px;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    transition: all 0.2s ease;
+}
+
+.surat-masuk-page .sm-menu li a i {
+    width: 30px;
+    min-width: 30px;
+
+    text-align: center;
+
+    font-size: 20px;
+    color: white;
+}
+
+.surat-masuk-page .sm-menu li a span {
+    white-space: nowrap;
+}
+
+
+/* HOVER */
+
+.surat-masuk-page .sm-menu li a:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+
+/* ACTIVE */
+
+.surat-masuk-page .sm-menu li.active a {
+    background: #408bd3;
+    color: white;
+}
+
+.surat-masuk-page .sm-menu li.active a i {
+    color: white;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+.surat-masuk-page .sm-content {
+    flex: 1;
+    min-width: 0;
+
+    padding: 35px 38px 50px;
+
+    box-sizing: border-box;
+
+    background: #f4f7fb;
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.surat-masuk-page .sm-title {
+    margin: 0 0 25px;
+
+    text-align: center;
+
+    color: #123f70;
+
+    font-size: 36px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   BUTTON TAMBAH
+   ========================================================= */
+
+.surat-masuk-page .sm-top-button {
+    margin-bottom: 18px;
+}
+
+.surat-masuk-page .sm-add-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    background: #123f70;
+    color: white;
+
+    padding: 13px 20px;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    transition: 0.2s ease;
+}
+
+.surat-masuk-page .sm-add-btn:hover {
+    background: #1c568e;
+    color: white;
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   TABLE BOX
+   ========================================================= */
+
+.surat-masuk-page .sm-table-box {
+    width: 100%;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 27px;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 8px 25px rgba(24, 59, 92, 0.08);
+
+    overflow-x: auto;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.surat-masuk-page .sm-table {
+    width: 100%;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    min-width: 850px;
+}
+
+
+/* =========================================================
+   HEADER TABLE
+   ========================================================= */
+
+.surat-masuk-page .sm-table thead th {
+    background: #123f70;
+    color: white;
+
+    padding: 17px 18px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    text-align: left;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   BODY TABLE
+   ========================================================= */
+
+.surat-masuk-page .sm-table tbody td {
+    padding: 18px;
+
+    color: #123f70;
+
+    font-size: 16px;
+
+    border-bottom: 1px solid #e4e9ef;
+
+    vertical-align: middle;
+}
+
+
+/* HOVER ROW */
+
+.surat-masuk-page .sm-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+
+/* =========================================================
+   ACTION
+   ========================================================= */
+
+.surat-masuk-page .sm-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.surat-masuk-page .sm-action form {
+    margin: 0;
+    padding: 0;
+}
+
+.surat-masuk-page .sm-action-btn {
+    width: 48px;
+    height: 48px;
+
+    border: none;
+    border-radius: 12px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    font-size: 17px;
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+.surat-masuk-page .sm-edit {
+    background: #fff2d8;
+    color: #e9a000;
+}
+
+.surat-masuk-page .sm-delete {
+    background: #ffe4e5;
+    color: #e5484d;
+}
+
+.surat-masuk-page .sm-action-btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .surat-masuk-page .sm-sidebar {
+        width: 240px;
+        min-width: 240px;
+    }
+
+    .surat-masuk-page .sm-content {
+        padding: 25px 20px;
+    }
+
+    .surat-masuk-page .sm-title {
+        font-size: 30px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .surat-masuk-page {
+        flex-direction: column;
+    }
+
+    .surat-masuk-page .sm-sidebar {
+        width: 100%;
+        min-width: 100%;
+        min-height: auto;
+    }
+
+    .surat-masuk-page .sm-menu li a {
+        min-height: 50px;
+    }
+
+    .surat-masuk-page .sm-content {
+        width: 100%;
+    }
+}

@@ -1,0 +1,85 @@
+@page {
+    size: A4 landscape;
+    margin: 15mm;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #000;
+}
+
+.laporan {
+    width: 100%;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #1f477d;
+}
+
+.header h2 {
+    margin: 3px 0;
+    font-size: 15px;
+    color: #1f477d;
+}
+
+.header h3 {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #1f477d;
+}
+
+.header p {
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #1f477d;
+    color: white;
+    border: 1px solid #000;
+    padding: 7px;
+    text-align: center;
+    font-weight: bold;
+}
+
+td {
+    border: 1px solid #000;
+    padding: 7px;
+    vertical-align: middle;
+}
+
+td:first-child {
+    text-align: center;
+    width: 35px;
+}
+
+.empty {
+    text-align: center;
+    padding: 15px;
+}
+
+.signature {
+    width: 250px;
+    margin-left: auto;
+    margin-top: 45px;
+    text-align: center;
+}
+
+.signature p {
+    margin: 0;
+}

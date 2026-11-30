@@ -1,0 +1,463 @@
+/* =========================================================
+   FIX SIDEBAR AGAR LEBIH COMPACT
+   ========================================================= */
+
+/* SIDEBAR */
+.wrapper .sidebar {
+    width: 300px !important;
+    min-width: 300px !important;
+    max-width: 300px !important;
+
+    padding: 20px 16px !important;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.wrapper .sidebar .logo {
+    margin-bottom: 30px !important;
+    padding-top: 5px !important;
+}
+
+
+/* LOGO IMAGE */
+.wrapper .sidebar .logo img {
+    width: 100px !important;
+    height: 100px !important;
+
+    margin-bottom: 14px !important;
+
+    border-radius: 16px !important;
+}
+
+
+/* NAMA KANTOR */
+.wrapper .sidebar .logo h3 {
+    font-size: 25px !important;
+    line-height: 1.15 !important;
+
+    margin-bottom: 14px !important;
+}
+
+
+/* NAMA NOTARIS */
+.wrapper .sidebar .logo small {
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+}
+
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.wrapper .sidebar > ul > li {
+    margin-bottom: 5px !important;
+}
+
+
+/* LINK MENU */
+.wrapper .sidebar .menu-link {
+    min-height: 52px !important;
+    height: 52px !important;
+
+    padding: 8px 18px !important;
+
+    border-radius: 14px !important;
+
+    gap: 14px !important;
+
+    font-size: 16px !important;
+}
+
+
+/* TEXT MENU */
+.wrapper .sidebar .menu-link span {
+    font-size: 16px !important;
+}
+
+
+/* =========================================================
+   ICON
+   ========================================================= */
+
+.wrapper .sidebar .menu-link > i {
+    width: 24px !important;
+    min-width: 24px !important;
+
+    font-size: 22px !important;
+}
+
+
+/* ICON SURAT KELUAR */
+.wrapper .sidebar .menu-link .icon-surat-keluar {
+    width: 24px !important;
+    min-width: 24px !important;
+
+    height: 24px !important;
+}
+
+
+/* =========================================================
+   MENU ACTIVE
+   ========================================================= */
+
+.wrapper .sidebar > ul > li.active .menu-link {
+    border-radius: 14px !important;
+}
+
+
+/* =========================================================
+   CONTENT HARUS MENGIKUTI SIDEBAR
+   ========================================================= */
+
+.wrapper .content {
+    margin-left: 300px !important;
+
+    width: calc(100% - 300px) !important;
+}
+
+
+/* =========================================================
+   PAGINATION
+   ========================================================= */
+
+.arsip-pagination {
+    width: calc(100% - 300px) !important;
+
+    margin-left: 300px !important;
+}
+
+
+/* =========================================================
+   AGAR TIDAK ADA SIDEBAR TERLALU BESAR DI SCREEN KECIL
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .wrapper .sidebar {
+        width: 280px !important;
+        min-width: 280px !important;
+        max-width: 280px !important;
+    }
+
+    .wrapper .content {
+        margin-left: 280px !important;
+
+        width: calc(100% - 280px) !important;
+    }
+
+    .arsip-pagination {
+        width: calc(100% - 280px) !important;
+
+        margin-left: 280px !important;
+    }
+
+    .wrapper .sidebar .logo h3 {
+        font-size: 23px !important;
+    }
+
+    .wrapper .sidebar .logo small {
+        font-size: 15px !important;
+    }
+
+    .wrapper .sidebar .menu-link {
+        min-height: 50px !important;
+        height: 50px !important;
+
+        font-size: 15px !important;
+    }
+
+    .wrapper .sidebar .menu-link span {
+        font-size: 15px !important;
+    }
+
+    .wrapper .sidebar .menu-link > i {
+        font-size: 21px !important;
+    }
+}
+
+
+/* =========================================================
+   BUTTON TAMBAH ARSIP
+   ========================================================= */
+
+.wrapper .search-area .add-arsip-btn {
+    width: 150px !important;
+    height: 52px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 7px !important;
+
+    padding: 0 12px !important;
+    margin: 0 !important;
+
+    background: #2d83d5 !important;
+
+    color: #fff !important;
+
+    border: none !important;
+
+    border-radius: 9px !important;
+
+    font-size: 14px !important;
+    font-weight: 600 !important;
+
+    line-height: 1 !important;
+
+    text-decoration: none !important;
+
+    white-space: nowrap !important;
+
+    cursor: pointer !important;
+
+    box-sizing: border-box !important;
+
+    flex-shrink: 0 !important;
+}
+
+.wrapper .search-area .add-arsip-btn i {
+    color: #fff !important;
+
+    font-size: 13px !important;
+}
+
+.wrapper .search-area .add-arsip-btn span {
+    color: #fff !important;
+
+    font-size: 14px !important;
+
+    font-weight: 600 !important;
+}
+
+
+/* =========================================================
+   AKSI ARSIP
+   DOWNLOAD - LIHAT - HAPUS
+   SEMUANYA SEJAJAR DAN SAMA
+   ========================================================= */
+
+.arsip-action {
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 12px !important;
+
+    white-space: nowrap !important;
+
+    padding: 10px !important;
+
+    min-width: 150px !important;
+}
+
+
+/* =========================================================
+   SEMUA TOMBOL AKSI
+   ========================================================= */
+
+.arsip-action .aksi-btn {
+    width: 36px !important;
+    height: 36px !important;
+
+    min-width: 36px !important;
+    max-width: 36px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+
+    background: transparent !important;
+
+    border: none !important;
+
+    border-radius: 6px !important;
+
+    box-shadow: none !important;
+
+    text-decoration: none !important;
+
+    cursor: pointer !important;
+
+    flex: 0 0 36px !important;
+}
+
+
+/* =========================================================
+   ICON DALAM TOMBOL
+   ========================================================= */
+
+.arsip-action .aksi-btn i {
+    font-size: 20px !important;
+
+    line-height: 1 !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+}
+
+
+/* =========================================================
+   DOWNLOAD
+   ========================================================= */
+
+.arsip-action .aksi-download {
+    color: #e53935 !important;
+}
+
+.arsip-action .aksi-download:hover {
+    color: #b71c1c !important;
+
+    background: transparent !important;
+
+    transform: scale(1.15);
+}
+
+
+/* =========================================================
+   LIHAT / PREVIEW
+   ========================================================= */
+
+.arsip-action .aksi-view {
+    color: #4b0082 !important;
+}
+
+.arsip-action .aksi-view:hover {
+    color: #26005c !important;
+
+    background: transparent !important;
+
+    transform: scale(1.15);
+}
+
+
+/* =========================================================
+   HAPUS
+   ========================================================= */
+
+.arsip-action .form-hapus {
+    width: 36px !important;
+    height: 36px !important;
+
+    min-width: 36px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 36px !important;
+}
+
+
+/* BUTTON HAPUS */
+.arsip-action .aksi-delete {
+    width: 36px !important;
+    height: 36px !important;
+
+    min-width: 36px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: transparent !important;
+
+    border: none !important;
+
+    border-radius: 6px !important;
+
+    box-shadow: none !important;
+
+    color: #111 !important;
+
+    font-size: 20px !important;
+
+    line-height: 1 !important;
+
+    cursor: pointer !important;
+
+    flex: 0 0 36px !important;
+}
+
+.arsip-action .aksi-delete:hover {
+    color: #d32f2f !important;
+
+    background: transparent !important;
+
+    transform: scale(1.15);
+}
+
+
+/* =========================================================
+   HILANGKAN STYLE BUTTON DEFAULT YANG MENGGANGGU
+   ========================================================= */
+
+.arsip-action button.aksi-btn {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+
+    outline: none !important;
+}
+
+
+/* =========================================================
+   JANGAN BIARKAN FORM HAPUS MELEBAR
+   ========================================================= */
+
+.arsip-action form {
+    border: none !important;
+
+    background: transparent !important;
+
+    box-shadow: none !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .arsip-action {
+        gap: 8px !important;
+
+        min-width: 130px !important;
+    }
+
+    .arsip-action .aksi-btn,
+    .arsip-action .form-hapus,
+    .arsip-action .aksi-delete {
+        width: 32px !important;
+        height: 32px !important;
+
+        min-width: 32px !important;
+
+        flex-basis: 32px !important;
+    }
+
+    .arsip-action .aksi-btn i {
+        font-size: 18px !important;
+    }
+}

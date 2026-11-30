@@ -1,0 +1,795 @@
+/* =========================================================
+   PPAT DATA KLIEN
+   ========================================================= */
+
+.ppat-klien-wrapper {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+
+    background: #f4f7fb;
+}
+
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+.ppat-klien-sidebar {
+    width: 320px;
+    min-width: 320px;
+    min-height: 100vh;
+
+    background: #0d3563;
+    color: #ffffff;
+
+    padding: 30px 18px;
+
+    box-sizing: border-box;
+}
+
+
+.ppat-klien-sidebar-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.ppat-klien-logo-box {
+    width: 116px;
+    height: 116px;
+
+    border: 2px solid #ffffff;
+    border-radius: 18px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+
+.ppat-klien-logo-box img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   NAMA KANTOR
+   ========================================================= */
+
+.ppat-klien-sidebar-header h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 26px;
+    line-height: 1.25;
+
+    font-weight: 700;
+}
+
+
+.ppat-klien-sidebar-header p {
+    margin: 18px 0 0;
+
+    color: #ffffff;
+
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   MENU SIDEBAR
+   ========================================================= */
+
+.ppat-klien-menu {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+.ppat-klien-menu a {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 15px 20px;
+
+    border-radius: 12px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    transition: 0.2s ease;
+}
+
+
+.ppat-klien-menu a:hover {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+
+.ppat-klien-menu a.active {
+    background: #4797dc;
+}
+
+
+.ppat-klien-menu i {
+    width: 28px;
+
+    text-align: center;
+
+    font-size: 21px;
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.ppat-klien-content {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 35px 45px;
+
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   HEADER HALAMAN
+   ========================================================= */
+
+.ppat-klien-page-header {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+.ppat-klien-page-header h1 {
+    margin: 0;
+
+    color: #164579;
+
+    font-size: 36px;
+
+    font-weight: 700;
+}
+
+
+.ppat-klien-page-header p {
+    margin: 8px 0 0;
+
+    color: #68809b;
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.ppat-klien-search {
+    width: 100%;
+    height: 52px;
+
+    margin-bottom: 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce4ee;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    padding: 0 18px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+
+.ppat-klien-search i {
+    color: #164579;
+
+    font-size: 19px;
+
+    margin-right: 14px;
+}
+
+
+.ppat-klien-search input {
+    flex: 1;
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    font-size: 16px;
+
+    color: #333;
+
+    background: transparent;
+}
+
+
+.ppat-klien-search input::placeholder {
+    color: #8c98a8;
+}
+
+
+/* =========================================================
+   CARD UTAMA
+   ========================================================= */
+
+.ppat-klien-main-card {
+    display: block;
+
+    width: 100%;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADER CARD
+   DAFTAR KLIEN + BUTTON TAMBAH
+   ========================================================= */
+
+.ppat-klien-card-header {
+    width: 100%;
+    min-height: 105px;
+
+    padding: 25px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+}
+
+
+/* BAGIAN JUDUL */
+
+.ppat-klien-card-header > div:first-child {
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+.ppat-klien-card-header h2 {
+    margin: 0;
+
+    color: #164579;
+
+    font-size: 26px;
+
+    font-weight: 700;
+}
+
+
+.ppat-klien-card-header p {
+    margin: 5px 0 0;
+
+    color: #68809b;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   BUTTON TAMBAH KLIEN
+   ========================================================= */
+
+.ppat-klien-btn-tambah {
+    flex-shrink: 0;
+
+    width: 175px;
+    height: 48px;
+
+    padding: 0 20px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    background: #2f82d3;
+
+    color: #ffffff;
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    box-sizing: border-box;
+
+    transition: 0.2s ease;
+}
+
+
+.ppat-klien-btn-tambah:hover {
+    background: #246db4;
+
+    color: #ffffff;
+}
+
+
+.ppat-klien-btn-tambah i {
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   PENTING: TABEL HARUS DI BAWAH HEADER
+   ========================================================= */
+
+.ppat-klien-table-wrapper {
+    display: block;
+
+    width: 100%;
+
+    clear: both;
+
+    overflow-x: auto;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.ppat-klien-table {
+    width: 100%;
+
+    min-width: 850px;
+
+    border-collapse: collapse;
+
+    table-layout: fixed;
+}
+
+
+/* =========================================================
+   HEADER TABLE
+   ========================================================= */
+
+.ppat-klien-table thead th {
+    height: 54px;
+
+    padding: 12px 14px;
+
+    background: #214c82;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LEBAR 6 KOLOM
+   ========================================================= */
+
+/* No */
+
+.ppat-klien-table th:nth-child(1),
+.ppat-klien-table td:nth-child(1) {
+    width: 60px;
+}
+
+
+/* Tanggal */
+
+.ppat-klien-table th:nth-child(2),
+.ppat-klien-table td:nth-child(2) {
+    width: 130px;
+}
+
+
+/* Nama Klien */
+
+.ppat-klien-table th:nth-child(3),
+.ppat-klien-table td:nth-child(3) {
+    width: 200px;
+}
+
+
+/* No Identitas */
+
+.ppat-klien-table th:nth-child(4),
+.ppat-klien-table td:nth-child(4) {
+    width: 200px;
+}
+
+
+/* Telepon */
+
+.ppat-klien-table th:nth-child(5),
+.ppat-klien-table td:nth-child(5) {
+    width: 170px;
+}
+
+
+/* Jenis Layanan */
+
+.ppat-klien-table th:nth-child(6),
+.ppat-klien-table td:nth-child(6) {
+    width: 180px;
+}
+
+
+/* =========================================================
+   ISI TABLE
+   ========================================================= */
+
+.ppat-klien-table tbody td {
+    height: 58px;
+
+    padding: 10px 14px;
+
+    border-bottom: 1px solid #e5e9ef;
+
+    text-align: center;
+
+    font-size: 15px;
+
+    color: #222;
+
+    box-sizing: border-box;
+
+    white-space: nowrap;
+}
+
+
+.ppat-klien-table tbody tr {
+    transition: 0.15s ease;
+}
+
+
+.ppat-klien-table tbody tr:hover {
+    background: #f7faff;
+}
+
+
+/* =========================================================
+   EMPTY DATA
+   ========================================================= */
+
+.ppat-klien-empty {
+    height: 100px !important;
+
+    text-align: center !important;
+
+    color: #777 !important;
+
+    font-size: 15px !important;
+}
+
+
+/* =========================================================
+   ACTION
+   ========================================================= */
+
+.ppat-klien-actions {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+}
+
+
+.ppat-klien-actions a,
+.ppat-klien-actions button {
+    width: 38px;
+    height: 38px;
+
+    padding: 0;
+
+    border: none;
+
+    border-radius: 8px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   VIEW
+   ========================================================= */
+
+.ppat-klien-action-view {
+    background: #e5f0ff;
+
+    color: #1769aa;
+}
+
+
+.ppat-klien-action-view:hover {
+    background: #d3e6ff;
+}
+
+
+/* =========================================================
+   EDIT
+   ========================================================= */
+
+.ppat-klien-action-edit {
+    background: #fff0cf;
+
+    color: #d99000;
+}
+
+
+.ppat-klien-action-edit:hover {
+    background: #ffe5ae;
+}
+
+
+/* =========================================================
+   DELETE
+   ========================================================= */
+
+.ppat-klien-action-delete {
+    background: #ffe0e0;
+
+    color: #dc3545;
+}
+
+
+.ppat-klien-action-delete:hover {
+    background: #ffcccc;
+}
+
+
+/* =========================================================
+   RESPONSIVE 1000px
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .ppat-klien-sidebar {
+        width: 240px;
+        min-width: 240px;
+    }
+
+    .ppat-klien-content {
+        padding: 25px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE 768px
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .ppat-klien-wrapper {
+        flex-direction: column;
+    }
+
+
+    .ppat-klien-sidebar {
+        width: 100%;
+        min-width: 100%;
+        min-height: auto;
+    }
+
+
+    .ppat-klien-content {
+        padding: 20px;
+    }
+
+
+    .ppat-klien-card-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 22px;
+    }
+
+
+    .ppat-klien-btn-tambah {
+        width: 100%;
+    }
+
+
+    .ppat-klien-table {
+        min-width: 850px;
+    }
+
+}
+
+/* =========================================================
+   FIX TOMBOL AKSI PPAT DATA KLIEN
+   ========================================================= */
+
+/* KOLOM AKSI */
+.ppat-klien-table th:last-child,
+.ppat-klien-table td:last-child {
+    width: 170px !important;
+    min-width: 170px !important;
+    max-width: 170px !important;
+
+    text-align: center !important;
+    vertical-align: middle !important;
+
+    padding: 10px !important;
+}
+
+
+/* WRAPPER TOMBOL AKSI */
+.ppat-klien-actions {
+    width: 100% !important;
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 8px !important;
+
+    flex-wrap: nowrap !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+/* SEMUA BUTTON AKSI */
+.ppat-klien-actions a,
+.ppat-klien-actions button {
+    flex: 0 0 38px !important;
+
+    width: 38px !important;
+    min-width: 38px !important;
+    max-width: 38px !important;
+
+    height: 38px !important;
+    min-height: 38px !important;
+    max-height: 38px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: none !important;
+
+    border-radius: 8px !important;
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    vertical-align: middle !important;
+
+    box-sizing: border-box !important;
+
+    cursor: pointer !important;
+
+    text-decoration: none !important;
+}
+
+
+/* ICON DI DALAM BUTTON */
+.ppat-klien-actions a i,
+.ppat-klien-actions button i {
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    display: block !important;
+
+    font-size: 16px !important;
+
+    line-height: 1 !important;
+}
+
+
+/* VIEW */
+.ppat-klien-action-view {
+    background: #e5f0ff !important;
+    color: #1769aa !important;
+}
+
+.ppat-klien-action-view:hover {
+    background: #d3e6ff !important;
+}
+
+
+/* EDIT */
+.ppat-klien-action-edit {
+    background: #fff0cf !important;
+    color: #d99000 !important;
+}
+
+.ppat-klien-action-edit:hover {
+    background: #ffe5ae !important;
+}
+
+
+/* DELETE */
+.ppat-klien-action-delete {
+    background: #ffe0e0 !important;
+    color: #dc3545 !important;
+}
+
+.ppat-klien-action-delete:hover {
+    background: #ffcccc !important;
+}

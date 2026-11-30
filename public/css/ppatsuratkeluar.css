@@ -1,0 +1,1221 @@
+/* =========================================================
+   PPAT SURAT KELUAR
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PAGE
+========================================================= */
+
+.ppat-suratkeluar-page {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.ppat-suratkeluar-sidebar {
+    width: 300px;
+    min-width: 300px;
+    background: #123f70;
+    color: white;
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.ppat-suratkeluar-brand {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+
+/* LOGO */
+
+.ppat-suratkeluar-logo {
+    width: 116px;
+    height: 116px;
+
+    margin: 0 auto 22px;
+
+    border: 2px solid white;
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+
+.ppat-suratkeluar-logo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* BRAND TITLE */
+
+.ppat-suratkeluar-brand h2 {
+    margin: 0;
+
+    font-size: 28px;
+    line-height: 1.15;
+
+    font-weight: 700;
+
+    color: white;
+}
+
+
+/* BRAND NAME */
+
+.ppat-suratkeluar-brand p {
+    margin-top: 24px;
+
+    margin-bottom: 0;
+
+    font-size: 18px;
+    line-height: 1.5;
+
+    color: white;
+}
+
+
+/* =========================================================
+   MENU
+========================================================= */
+
+.ppat-suratkeluar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+/* MENU LINK */
+
+.ppat-suratkeluar-menu a {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    min-height: 58px;
+
+    padding: 0 22px;
+
+    border-radius: 15px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    transition: 0.2s ease;
+}
+
+
+/* ICON */
+
+.ppat-suratkeluar-menu a i {
+    width: 28px;
+
+    text-align: center;
+
+    font-size: 22px;
+}
+
+
+/* HOVER */
+
+.ppat-suratkeluar-menu a:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+
+/* ACTIVE */
+
+.ppat-suratkeluar-menu a.active {
+    background: #4699df;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.ppat-suratkeluar-content {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 42px 40px;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.ppat-suratkeluar-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+
+.ppat-suratkeluar-header-title h1 {
+    margin: 0;
+
+    color: #123f70;
+
+    font-size: 38px;
+
+    font-weight: 700;
+}
+
+
+.ppat-suratkeluar-header-title p {
+    margin: 12px 0 0;
+
+    color: #71869c;
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.ppat-suratkeluar-toolbar {
+    margin-bottom: 20px;
+}
+
+
+.ppat-suratkeluar-search {
+    width: 485px;
+
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+
+    background: white;
+
+    border: 1px solid #dce4ee;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+
+.ppat-suratkeluar-search i {
+    width: 48px;
+
+    text-align: center;
+
+    color: #6e88a4;
+
+    font-size: 17px;
+}
+
+
+.ppat-suratkeluar-search input {
+    flex: 1;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    padding: 0 15px 0 0;
+
+    font-size: 16px;
+
+    color: #123f70;
+}
+
+
+.ppat-suratkeluar-search input::placeholder {
+    color: #7c8da1;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.ppat-suratkeluar-card {
+    width: 100%;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 28px 30px 20px;
+
+    box-shadow: 0 8px 25px rgba(18, 63, 112, 0.06);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.ppat-suratkeluar-card-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+.ppat-suratkeluar-card-header > div {
+    flex: 1;
+}
+
+
+.ppat-suratkeluar-card-header h2 {
+    margin: 0;
+
+    color: #123f70;
+
+    font-size: 23px;
+
+    font-weight: 700;
+}
+
+
+.ppat-suratkeluar-card-header p {
+    margin: 7px 0 0;
+
+    color: #71869c;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   BUTTON TAMBAH
+========================================================= */
+
+.ppat-btn-tambah {
+    flex-shrink: 0;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 48px;
+
+    padding: 0 20px;
+
+    background: #28598f;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+
+.ppat-btn-tambah i {
+    font-size: 15px;
+}
+
+
+.ppat-btn-tambah:hover {
+    background: #1f4d80;
+
+    color: white;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.ppat-suratkeluar-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    overflow-y: hidden;
+}
+
+
+/* SCROLLBAR */
+
+.ppat-suratkeluar-table-wrapper::-webkit-scrollbar {
+    height: 9px;
+}
+
+
+.ppat-suratkeluar-table-wrapper::-webkit-scrollbar-track {
+    background: #eef2f6;
+
+    border-radius: 10px;
+}
+
+
+.ppat-suratkeluar-table-wrapper::-webkit-scrollbar-thumb {
+    background: #999;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.ppat-suratkeluar-table {
+    width: 100%;
+
+    min-width: 1100px;
+
+    border-collapse: separate;
+
+    border-spacing: 0;
+
+    color: #111;
+}
+
+
+/* =========================================================
+   TABEL SURAT KELUAR PPAT
+========================================================= */
+
+.ppat-suratkeluar-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* HEADER TABEL */
+.ppat-suratkeluar-table th {
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+/* ISI TABEL */
+.ppat-suratkeluar-table td {
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+/* KOLOM AKSI */
+.ppat-suratkeluar-table th:last-child,
+.ppat-suratkeluar-table td:last-child {
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+
+/* HEADER ROUNDING */
+
+.ppat-suratkeluar-table thead th:first-child {
+    border-radius: 0;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.ppat-suratkeluar-table tbody td {
+    height: 86px;
+
+    padding: 15px 18px;
+
+    border-bottom: 1px solid #e3e9f0;
+
+    font-size: 15px;
+
+    white-space: nowrap;
+
+    vertical-align: middle;
+}
+
+
+.ppat-suratkeluar-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+
+.ppat-suratkeluar-table tbody td strong {
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.ppat-status {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 8px 13px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+
+.ppat-status > span {
+    width: 7px;
+
+    height: 7px;
+
+    border-radius: 50%;
+
+    display: inline-block;
+}
+
+
+/* TERKIRIM */
+
+.ppat-status.terkirim {
+    background: #e8f8f0;
+
+    color: #15945f;
+}
+
+
+.ppat-status.terkirim > span {
+    background: #15945f;
+}
+
+
+/* DIPROSES */
+
+.ppat-status.diproses {
+    background: #fff4df;
+
+    color: #df9000;
+}
+
+
+.ppat-status.diproses > span {
+    background: #df9000;
+}
+
+
+/* DRAF */
+
+.ppat-status.draf {
+    background: #edf1f5;
+
+    color: #718096;
+}
+
+
+.ppat-status.draf > span {
+    background: #718096;
+}
+
+
+/* =========================================================
+   AKSI
+========================================================= */
+
+.ppat-suratkeluar-actions {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    gap: 10px;
+}
+
+
+/* ACTION BUTTON */
+
+.ppat-action {
+    width: 52px;
+
+    height: 52px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.2s ease;
+}
+
+
+/* VIEW */
+
+.ppat-action.view {
+    background: #e7f0ff;
+
+    color: #2875d8;
+}
+
+
+.ppat-action.view:hover {
+    background: #d8e7ff;
+}
+
+
+/* EDIT */
+
+.ppat-action.edit {
+    background: #fff2d8;
+
+    color: #ed9c00;
+}
+
+
+.ppat-action.edit:hover {
+    background: #ffe9bf;
+}
+
+
+/* DELETE */
+
+.ppat-action.delete {
+    background: #ffe2e5;
+
+    color: #e9434f;
+}
+
+
+.ppat-action.delete:hover {
+    background: #ffd3d8;
+}
+
+
+/* FORM DI AKSI */
+
+.ppat-suratkeluar-actions form {
+    margin: 0;
+
+    padding: 0;
+}
+
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.ppat-empty {
+    text-align: center !important;
+
+    padding: 60px 20px !important;
+
+    color: #71869c;
+}
+
+
+.ppat-empty i {
+    font-size: 38px;
+
+    margin-bottom: 15px;
+}
+
+
+.ppat-empty h3 {
+    margin: 0 0 8px;
+
+    color: #123f70;
+
+    font-size: 18px;
+}
+
+
+.ppat-empty p {
+    margin: 0;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .ppat-suratkeluar-sidebar {
+        width: 240px;
+
+        min-width: 240px;
+    }
+
+    .ppat-suratkeluar-brand h2 {
+        font-size: 23px;
+    }
+
+    .ppat-suratkeluar-brand p {
+        font-size: 16px;
+    }
+
+    .ppat-suratkeluar-menu a {
+        font-size: 15px;
+    }
+
+    .ppat-suratkeluar-content {
+        padding: 35px 25px;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .ppat-suratkeluar-page {
+        display: block;
+    }
+
+    .ppat-suratkeluar-sidebar {
+        width: 100%;
+
+        min-width: 100%;
+
+        min-height: auto;
+    }
+
+    .ppat-suratkeluar-menu {
+        flex-direction: row;
+
+        flex-wrap: wrap;
+    }
+
+    .ppat-suratkeluar-menu a {
+        flex: 1 1 180px;
+    }
+
+    .ppat-suratkeluar-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .ppat-suratkeluar-search {
+        width: 100%;
+    }
+
+    .ppat-suratkeluar-card-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+/* =========================================================
+   PPAT SURAT KELUAR - SHOW & EDIT
+   ========================================================= */
+
+/* =========================
+   HALAMAN SHOW
+   ========================= */
+
+.ppat-sk-detail-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 40px 30px;
+}
+
+.ppat-sk-detail-card {
+    width: 100%;
+    max-width: 1035px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 52px 45px 32px;
+    box-shadow: 0 10px 25px rgba(30, 70, 110, 0.08);
+}
+
+.ppat-sk-detail-card h1 {
+    margin: 0 0 35px;
+    color: #174579;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.ppat-sk-detail-list {
+    width: 100%;
+}
+
+.ppat-sk-detail-row {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    align-items: center;
+    min-height: 36px;
+    margin-bottom: 2px;
+}
+
+.ppat-sk-detail-label {
+    color: #174579;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.ppat-sk-detail-value {
+    color: #222222;
+    font-size: 18px;
+}
+
+.ppat-sk-detail-button-area {
+    margin-top: 30px;
+}
+
+.ppat-sk-back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+    padding: 0 28px;
+    border-radius: 9px;
+    background: #204f85;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.2s ease;
+}
+
+.ppat-sk-back-button:hover {
+    background: #173e6a;
+}
+
+
+/* =========================
+   HALAMAN EDIT
+   ========================= */
+
+.ppat-sk-edit-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 0;
+}
+
+.ppat-sk-edit-card {
+    width: 100%;
+    max-width: 1045px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 48px 38px 38px;
+    box-shadow: 0 10px 25px rgba(30, 70, 110, 0.08);
+}
+
+.ppat-sk-edit-card h1 {
+    margin: 0 0 34px;
+    color: #174579;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.ppat-sk-edit-form {
+    width: 100%;
+}
+
+.ppat-sk-edit-field {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.ppat-sk-edit-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #174579;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.ppat-sk-edit-field input,
+.ppat-sk-edit-field select {
+    width: 100%;
+    height: 45px;
+    padding: 0 13px;
+    border: 1px solid #d5dce5;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #222222;
+    font-size: 15px;
+    outline: none;
+}
+
+.ppat-sk-edit-field input:focus,
+.ppat-sk-edit-field select:focus {
+    border-color: #24558a;
+    box-shadow: 0 0 0 2px rgba(36, 85, 138, 0.08);
+}
+
+
+/* =========================
+   BUTTON EDIT
+   ========================= */
+
+.ppat-sk-edit-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.ppat-sk-edit-back {
+    height: 45px;
+    min-width: 135px;
+    padding: 0 22px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #d1d4d8;
+    color: #111111;
+
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.ppat-sk-edit-back:hover {
+    background: #c2c5c9;
+}
+
+.ppat-sk-edit-save {
+    height: 45px;
+    min-width: 190px;
+    padding: 0 22px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #204f85;
+    color: #ffffff;
+
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.ppat-sk-edit-save:hover {
+    background: #173e6a;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 800px) {
+
+    .ppat-sk-detail-page {
+        padding: 25px 15px;
+    }
+
+    .ppat-sk-detail-card {
+        padding: 35px 25px;
+    }
+
+    .ppat-sk-detail-card h1 {
+        font-size: 30px;
+    }
+
+    .ppat-sk-detail-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        margin-bottom: 15px;
+    }
+
+    .ppat-sk-detail-label {
+        font-size: 16px;
+    }
+
+    .ppat-sk-detail-value {
+        font-size: 16px;
+    }
+
+    .ppat-sk-edit-card {
+        padding: 35px 25px;
+    }
+
+    .ppat-sk-edit-card h1 {
+        font-size: 30px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .ppat-sk-edit-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ppat-sk-edit-back,
+    .ppat-sk-edit-save {
+        width: 100%;
+    }
+
+}
+
+/* =========================================================
+   FIX BUTTON AKSI PPAT SURAT KELUAR
+========================================================= */
+
+.ppat-suratkeluar-actions {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 10px !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    white-space: nowrap !important;
+}
+
+
+/* SEMUA BUTTON AKSI */
+
+.ppat-suratkeluar-actions .ppat-action,
+.ppat-suratkeluar-actions a,
+.ppat-suratkeluar-actions button {
+    width: 52px !important;
+    height: 52px !important;
+
+    min-width: 52px !important;
+    max-width: 52px !important;
+
+    min-height: 52px !important;
+    max-height: 52px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    position: static !important;
+    transform: none !important;
+
+    flex: 0 0 52px !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* FORM HAPUS */
+
+.ppat-suratkeluar-actions form {
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 52px !important;
+    height: 52px !important;
+
+    min-width: 52px !important;
+    min-height: 52px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    position: static !important;
+
+    flex: 0 0 52px !important;
+
+    transform: none !important;
+}
+
+
+/* BUTTON HAPUS DI DALAM FORM */
+
+.ppat-suratkeluar-actions form button {
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 52px !important;
+    height: 52px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    position: static !important;
+    transform: none !important;
+}
+
+
+/* KOLOM AKSI */
+
+.ppat-suratkeluar-table th:last-child,
+.ppat-suratkeluar-table td:last-child {
+    vertical-align: middle !important;
+    text-align: center !important;
+}
+
+
+/* JAGA-JAGA AGAR TIDAK ADA SPASI DARI FORM */
+
+.ppat-suratkeluar-actions form::before,
+.ppat-suratkeluar-actions form::after {
+    display: none !important;
+}
+
+/* =====================================================
+   TOMBOL EDIT SURAT KELUAR PPAT
+===================================================== */
+
+.ppat-sk-edit-page .ppat-sk-edit-buttons {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: stretch !important;
+    gap: 16px !important;
+    width: 100% !important;
+    margin-top: 30px !important;
+}
+
+.ppat-sk-edit-page .ppat-sk-edit-back {
+    width: 180px !important;
+    min-width: 180px !important;
+    height: 52px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+
+    background: #d1d5db !important;
+    color: #111827 !important;
+
+    border-radius: 8px !important;
+    text-decoration: none !important;
+
+    font-size: 17px !important;
+    font-weight: 500 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.ppat-sk-edit-page .ppat-sk-edit-save {
+    flex: 1 !important;
+    width: auto !important;
+    height: 52px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+
+    background: #174f86 !important;
+    color: white !important;
+
+    border: none !important;
+    border-radius: 8px !important;
+
+    font-size: 17px !important;
+    font-weight: 500 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    cursor: pointer !important;
+}
+
+.ppat-sk-edit-page .ppat-sk-edit-back:hover {
+    background: #c4c8ce !important;
+}
+
+.ppat-sk-edit-page .ppat-sk-edit-save:hover {
+    background: #123e6a !important;
+}
+
+
+/* HP */
+@media (max-width: 600px) {
+
+    .ppat-sk-edit-page .ppat-sk-edit-buttons {
+        flex-direction: column !important;
+    }
+
+    .ppat-sk-edit-page .ppat-sk-edit-back,
+    .ppat-sk-edit-page .ppat-sk-edit-save {
+        width: 100% !important;
+        min-width: 100% !important;
+    }
+
+}

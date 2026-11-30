@@ -1,0 +1,1373 @@
+/* =========================================================
+   DATA KLIEN - FINAL CLEAN CSS
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================================================
+   WRAPPER
+   ========================================================= */
+
+.klien-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: #f4f7fb;
+}
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+.klien-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 320px;
+    height: 100vh;
+
+    background: #0b2d57;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    z-index: 1000;
+}
+
+/* scrollbar */
+
+.klien-sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.klien-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.klien-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+
+/* =========================================================
+   SIDEBAR HEADER
+   ========================================================= */
+
+.klien-sidebar-header {
+    width: 100%;
+    padding-top: 18px;
+
+    text-align: center;
+}
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.klien-logo-box {
+     width: 105px;
+    height: 105px;
+
+    margin: 0 auto 18px;
+
+    border: 2px solid #d7e2ef;
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.klien-logo-box img {
+    width: 70px;
+    height: 70px;
+
+    object-fit: contain;
+    display: block;
+}
+
+/* =========================================================
+   NAMA KANTOR
+   ========================================================= */
+
+.klien-sidebar-header h2 {
+    margin: 0;
+    padding: 0;
+
+    color: #ffffff;
+
+    font-size: 25px;
+    font-weight: 700;
+
+    line-height: 1.25;
+}
+
+/* =========================================================
+   NAMA NOTARIS
+   ========================================================= */
+
+.klien-sidebar-header p {
+    margin: 16px 0 0;
+
+    color: #dce7f5;
+
+    font-size: 15px;
+    font-weight: 400;
+
+    line-height: 1.55;
+}
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.klien-menu {
+    margin: 30px 12px 25px;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+/* =========================================================
+   MENU LINK
+   ========================================================= */
+
+.klien-menu a {
+    width: 100%;
+     height: 54px;
+    padding: 0 12px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14x;
+
+    border-radius: 14px;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 400;
+
+    transition: background 0.2s ease;
+}
+
+/* ICON */
+
+.klien-menu a i {
+    width: 25px;
+    min-width: 25px;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    text-align: center;
+}
+
+/* TEXT */
+
+.klien-menu a span {
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 400;
+
+    white-space: nowrap;
+}
+
+/* HOVER */
+
+.klien-menu a:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* ACTIVE */
+
+.klien-menu a.active {
+    background: #438bd1;
+}
+
+.klien-menu a.active i,
+.klien-menu a.active span {
+    color: #ffffff;
+}
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.klien-content {
+    width: calc(100% - 320px);
+
+    min-height: 100vh;
+
+    margin-left: 320px;
+
+    padding: 35px 40px 50px;
+
+    background: #f4f7fb;
+}
+
+/* =========================================================
+   BATAS CONTENT
+   ========================================================= */
+
+.klien-content > * {
+    width: 100%;
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.klien-page-header {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.klien-page-header h1 {
+    margin: 0 0 8px;
+
+    color: #174579;
+
+    font-size: 32px;
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+.klien-page-header p {
+    margin: 0;
+
+    color: #61738a;
+
+    font-size: 15px;
+}
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.klien-search {
+    position: relative;
+
+    margin-bottom: 20px;
+}
+
+.klien-search i {
+    position: absolute;
+
+    left: 17px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #174579;
+
+    font-size: 16px;
+
+    z-index: 2;
+}
+
+.klien-search input {
+    width: 100%;
+    height: 48px;
+
+    padding: 0 18px 0 45px;
+
+    border: 1px solid #dce4ee;
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #174579;
+
+    font-size: 14px;
+
+    box-shadow: 0 2px 8px rgba(20, 60, 100, 0.04);
+}
+
+.klien-search input:focus {
+    border-color: #438ed4;
+
+    box-shadow: 0 0 0 3px rgba(67, 142, 212, 0.12);
+}
+
+/* =========================================================
+   CARD UMUM
+   ========================================================= */
+
+.klien-main-card,
+.klien-detail-card,
+.klien-history-card {
+
+    background: #ffffff;
+
+    border-radius: 14px;
+
+    box-shadow: 0 4px 15px rgba(30, 60, 90, 0.06);
+
+    overflow: hidden;
+}
+
+/* =========================================================
+   DAFTAR KLIEN
+   ========================================================= */
+
+.klien-main-card {
+    margin-bottom: 20px;
+}
+
+.klien-card-header {
+    padding: 18px 22px 12px;
+}
+
+.klien-card-header h2 {
+    margin: 0 0 4px;
+
+    color: #174579;
+
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.klien-card-header p {
+    margin: 0;
+
+    color: #718096;
+
+    font-size: 14px;
+}
+
+/* =========================================================
+   TABLE DAFTAR KLIEN
+   ========================================================= */
+
+.klien-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.klien-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    table-layout: fixed;
+}
+
+.klien-table th {
+    height: 48px;
+
+    padding: 0 14px;
+
+    background: #1d447b;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-align: center;
+}
+
+.klien-table td {
+    height: 50px;
+
+    padding: 0 14px;
+
+    color: #174579;
+
+    font-size: 14px;
+
+    text-align: center;
+
+    border-bottom: 1px solid #e8edf3;
+}
+
+.klien-table tbody tr:hover td {
+    background: #f8fafc;
+}
+
+/* kolom */
+
+.klien-table th:nth-child(1),
+.klien-table td:nth-child(1) {
+    width: 8%;
+}
+
+.klien-table th:nth-child(2),
+.klien-table td:nth-child(2) {
+    width: 22%;
+}
+
+.klien-table th:nth-child(3),
+.klien-table td:nth-child(3) {
+    width: 25%;
+}
+
+.klien-table th:nth-child(4),
+.klien-table td:nth-child(4) {
+    width: 20%;
+}
+
+.klien-table th:nth-child(5),
+.klien-table td:nth-child(5) {
+    width: 25%;
+}
+
+/* =========================================================
+   DETAIL KLIEN
+   ========================================================= */
+
+.klien-detail-card {
+    margin-bottom: 20px;
+
+    padding: 22px;
+}
+
+.klien-detail-header {
+    margin-bottom: 20px;
+}
+
+.klien-detail-header h2 {
+    margin: 0 0 4px;
+
+    color: #174579;
+
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.klien-detail-header p {
+    margin: 0;
+
+    color: #718096;
+
+    font-size: 14px;
+}
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.klien-form-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px 22px;
+}
+
+.klien-input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.klien-input-group.klien-full {
+    grid-column: 1 / -1;
+}
+
+.klien-input-group label {
+    margin-bottom: 8px;
+
+    color: #174579;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.klien-input-group input,
+.klien-input-group textarea {
+
+    width: 100%;
+
+    border: 1px solid #d9e2ec;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #174579;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.klien-input-group input {
+    height: 46px;
+
+    padding: 0 15px;
+}
+
+.klien-input-group textarea {
+    min-height: 100px;
+
+    padding: 13px 15px;
+
+    resize: vertical;
+}
+
+.klien-input-group input:focus,
+.klien-input-group textarea:focus {
+
+    border-color: #438ed4;
+
+    box-shadow: 0 0 0 3px rgba(67, 142, 212, 0.10);
+}
+
+/* =========================================================
+   BUTTON SIMPAN
+   ========================================================= */
+
+.klien-save-btn {
+
+    width: 140px !important;
+    height: 40px !important;
+
+    margin: 22px auto 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 7px;
+
+    border: none !important;
+    border-radius: 8px !important;
+
+    background: #438ed4 !important;
+    background-color: #438ed4 !important;
+
+    color: #ffffff !important;
+
+    font-family: Arial, Helvetica, sans-serif !important;
+
+    font-size: 14px !important;
+    font-weight: 600 !important;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.klien-save-btn:hover {
+    background: #347fc4 !important;
+
+    transform: translateY(-1px);
+}
+
+/* =========================================================
+   RIWAYAT & DOKUMEN
+   ========================================================= */
+
+.klien-history-card {
+    margin-bottom: 30px;
+}
+
+/* =========================================================
+   TAB
+   ========================================================= */
+
+.klien-tabs {
+
+    width: 100%;
+
+    height: 54px;
+
+    display: flex;
+
+    align-items: stretch;
+    justify-content: center;
+
+    border-bottom: 1px solid #e5eaf0;
+
+    background: #ffffff;
+}
+
+.klien-tab {
+
+    width: 190px !important;
+    height: 54px !important;
+
+    padding: 0 15px !important;
+
+    margin: 0 !important;
+
+    border: none !important;
+    border-bottom: 3px solid transparent !important;
+
+    border-radius: 0 !important;
+
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+
+    color: #718096 !important;
+
+    font-family: Arial, Helvetica, sans-serif !important;
+
+    font-size: 14px !important;
+    font-weight: 600 !important;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.klien-tab:hover {
+    background: #f8fafc !important;
+
+    color: #174579 !important;
+}
+
+.klien-tab.active {
+    background: #ffffff !important;
+
+    color: #174579 !important;
+
+    border-bottom: 3px solid #438ed4 !important;
+}
+
+/* =========================================================
+   HISTORY TABLE
+   ========================================================= */
+
+.klien-history-table {
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+.klien-history-table th {
+
+    height: 48px;
+
+    padding: 0 14px;
+
+    background: #1d447b;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-align: center;
+}
+
+.klien-history-table td {
+
+    height: 50px;
+
+    padding: 0 14px;
+
+    color: #174579;
+
+    font-size: 14px;
+
+    text-align: center;
+
+    border-bottom: 1px solid #e8edf3;
+}
+
+.klien-history-table tbody tr:hover td {
+    background: #f8fafc;
+}
+
+/* =========================================================
+   BADGE SELESAI
+   ========================================================= */
+
+.klien-badge.green {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 68px;
+    height: 28px;
+
+    padding: 0 11px;
+
+    border-radius: 20px;
+
+    background: #e9f8ef;
+
+    color: #159447;
+
+    border: 1px solid #159447;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .klien-sidebar {
+        width: 290px;
+    }
+
+    .klien-content {
+        width: calc(100% - 300px);
+
+        margin-left: 300px;
+
+        padding: 30px;
+    }
+
+    .klien-menu {
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+
+    .klien-menu a {
+        font-size: 16px;
+    }
+
+    .klien-menu a span {
+        font-size: 15px;
+    }
+
+    .klien-sidebar-header h2 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 850px) {
+
+    .klien-sidebar {
+        position: relative;
+
+        width: 100%;
+        height: auto;
+
+        min-height: auto;
+    }
+
+    .klien-content {
+        width: calc(100% - 290px);
+        
+        margin-left: 290px;
+
+        padding: 25px 20px;
+    }
+
+    .klien-menu {
+        margin-bottom: 20px;
+    }
+
+    .klien-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .klien-input-group.klien-full {
+        grid-column: auto;
+    }
+
+    .klien-page-header h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .klien-content {
+        padding: 20px 12px;
+    }
+
+    .klien-detail-card {
+        padding: 16px;
+    }
+
+    .klien-tabs {
+        height: 48px;
+    }
+
+    .klien-tab {
+        width: 50% !important;
+        height: 48px !important;
+        font-size: 13px !important;
+    }
+
+    .klien-table,
+    .klien-history-table {
+        min-width: 700px;
+    }
+
+    .klien-table-wrapper {
+        overflow-x: auto;
+    }
+}
+
+/* =========================================================
+   FINAL FIX - JARAK ICON DAN TEXT SIDEBAR DATA KLIEN
+   ========================================================= */
+
+/* Sidebar */
+.klien-sidebar {
+    width: 346px !important;
+    min-width: 346px !important;
+    max-width: 346px !important;
+}
+
+/* Menu */
+.klien-sidebar .sidebar-menu {
+    margin: 45px 0 0 !important;
+    padding: 0 22px !important;
+    list-style: none !important;
+}
+
+/* Item menu */
+.klien-sidebar .sidebar-menu li {
+    margin: 0 0 7px !important;
+    padding: 0 !important;
+}
+
+/* Link menu */
+.klien-sidebar .sidebar-menu li a {
+    width: 100% !important;
+    height: 68px !important;
+
+    padding: 0 25px !important;
+
+    display: flex !important;
+    align-items: center !important;
+
+    /* jangan gunakan gap */
+    gap: 0 !important;
+
+    border-radius: 20px !important;
+
+    color: #fff !important;
+    text-decoration: none !important;
+
+    font-size: 20px !important;
+    font-weight: 400 !important;
+
+    box-sizing: border-box !important;
+}
+
+/* =========================================================
+   ICON
+   ========================================================= */
+
+.klien-sidebar .sidebar-menu li a i {
+    width: 30px !important;
+    min-width: 30px !important;
+
+    margin-right: 25px !important;
+
+    font-size: 23px !important;
+
+    text-align: center !important;
+
+    color: #fff !important;
+}
+
+
+/* =========================================================
+   TEXT
+   ========================================================= */
+
+.klien-sidebar .sidebar-menu li a span {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-size: 20px !important;
+    line-height: 1 !important;
+
+    color: #fff !important;
+
+    white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   MENU AKTIF
+   ========================================================= */
+
+.klien-sidebar .sidebar-menu li.active a {
+    background: #438fd3 !important;
+    color: #fff !important;
+
+    border-radius: 20px !important;
+}
+
+
+/* Icon & text menu aktif */
+.klien-sidebar .sidebar-menu li.active a i,
+.klien-sidebar .sidebar-menu li.active a span {
+    color: #fff !important;
+}
+
+
+/* =========================================================
+   HOVER
+   ========================================================= */
+
+.klien-sidebar .sidebar-menu li a:hover {
+    background: rgba(67, 143, 211, 0.25) !important;
+}
+
+/* =========================================================
+   FIX FINAL SIDEBAR DATA KLIEN
+   SIDEBAR LEBIH KECIL & COMPACT
+   ========================================================= */
+
+/* SIDEBAR */
+.klien-sidebar {
+    width: 300px !important;
+    min-width: 300px !important;
+    max-width: 300px !important;
+
+    background: #0b2d57 !important;
+
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+}
+
+
+/* =========================================================
+   HEADER SIDEBAR
+   ========================================================= */
+
+.klien-sidebar-header {
+    padding-top: 18px !important;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.klien-logo-box {
+    width: 110px !important;
+    height: 110px !important;
+
+    margin: 0 auto 18px !important;
+
+    border-radius: 14px !important;
+    border: 2px solid #d7e2ef !important;
+}
+
+
+.klien-logo-box img {
+    width: 78px !important;
+    height: 78px !important;
+}
+
+
+/* Jika HTML menggunakan .logo */
+.klien-sidebar .logo {
+    padding-top: 18px !important;
+}
+
+
+.klien-sidebar .logo img {
+    width: 110px !important;
+    height: 110px !important;
+
+    margin: 0 auto 18px !important;
+
+    border-radius: 14px !important;
+}
+
+
+/* =========================================================
+   NAMA KANTOR
+   ========================================================= */
+
+.klien-sidebar-header h2,
+.klien-sidebar .logo h3 {
+    margin: 0 0 14px !important;
+
+    font-size: 25px !important;
+
+    line-height: 1.2 !important;
+}
+
+
+/* =========================================================
+   NAMA NOTARIS
+   ========================================================= */
+
+.klien-sidebar-header p,
+.klien-sidebar .logo small {
+    font-size: 16px !important;
+
+    line-height: 1.5 !important;
+}
+
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.klien-menu,
+.klien-sidebar .sidebar-menu {
+    margin-top: 28px !important;
+
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+}
+
+
+/* =========================================================
+   ITEM MENU
+   ========================================================= */
+
+.klien-menu li,
+.klien-sidebar .sidebar-menu li {
+    margin-bottom: 3px !important;
+}
+
+
+/* =========================================================
+   LINK MENU
+   ========================================================= */
+
+.klien-menu a,
+.klien-sidebar .sidebar-menu li a {
+    width: 100% !important;
+
+    height: 56px !important;
+
+    padding: 0 16px !important;
+
+    border-radius: 14px !important;
+
+    font-size: 16px !important;
+
+    line-height: 1 !important;
+}
+
+
+/* =========================================================
+   ICON
+   ========================================================= */
+
+.klien-menu a i,
+.klien-sidebar .sidebar-menu li a i {
+    width: 24px !important;
+    min-width: 24px !important;
+
+    margin-right: 18px !important;
+
+    font-size: 19px !important;
+
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   TEXT MENU
+   ========================================================= */
+
+.klien-menu a span,
+.klien-sidebar .sidebar-menu li a span {
+    font-size: 16px !important;
+
+    line-height: 1 !important;
+}
+
+
+/* =========================================================
+   MENU AKTIF
+   ========================================================= */
+
+.klien-menu a.active,
+.klien-sidebar .sidebar-menu li.active a {
+    background: #438fd3 !important;
+
+    border-radius: 14px !important;
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.klien-content {
+    width: calc(100% - 300px) !important;
+
+    margin-left: 300px !important;
+}
+
+
+/* =========================================================
+   HOVER
+   ========================================================= */
+
+.klien-menu a:hover,
+.klien-sidebar .sidebar-menu li a:hover {
+    background: rgba(67, 143, 211, 0.25) !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .klien-sidebar {
+        width: 300px !important;
+        min-width: 300px !important;
+        max-width: 300px !important;
+    }
+
+    .klien-content {
+        width: calc(100% - 300px) !important;
+        margin-left: 300px !important;
+    }
+
+    .klien-menu,
+    .klien-sidebar .sidebar-menu {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    .klien-menu a,
+    .klien-sidebar .sidebar-menu li a {
+        height: 56px !important;
+        font-size: 16px !important;
+    }
+
+    .klien-menu a span,
+    .klien-sidebar .sidebar-menu li a span {
+        font-size: 16px !important;
+    }
+}
+
+
+/* =========================================================
+   JIKA LAYAR KECIL
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .klien-sidebar {
+        width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+
+        position: relative !important;
+    }
+
+    .klien-content {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+}
+
+.edit-group select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    color: #333;
+    outline: none;
+}
+
+.edit-group select:focus {
+    border-color: #1f4f85;
+}/* =========================================
+   BUTTON TAMBAH KLIEN
+   ========================================= */
+
+.klien-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 24px;
+}
+
+.btn-tambah-klien {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background: #2f80d0;
+    color: white;
+
+    padding: 12px 22px;
+
+    min-width: 150px;
+    height: 44px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+
+    box-sizing: border-box;
+
+    transition: all 0.2s ease;
+}
+
+.btn-tambah-klien:hover {
+    background: #1f6fb8;
+    color: white;
+    transform: translateY(-1px);
+}
+
+.btn-tambah-klien i {
+    font-size: 14px;
+}
+
+/* =========================================
+   JENIS LAYANAN - FORM TAMBAH KLIEN
+   ========================================= */
+
+.edit-group select {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    background-color: #fff;
+
+    color: #1f4d85;
+    font-size: 15px;
+    font-family: inherit;
+
+    outline: none;
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.edit-group select:focus {
+    border-color: #2f80d0;
+
+    box-shadow: 0 0 0 2px rgba(47, 128, 208, 0.1);
+}
+
+.edit-group select option {
+    color: #1f4d85;
+    background-color: #fff;
+}
+
+.error-message {
+    display: block;
+    margin-top: 5px;
+    color: #dc3545;
+    font-size: 13px;
+}
+
+/* =========================================================
+   TABEL KLIEN
+   ========================================================= */
+
+.klien-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.klien-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* HEADER */
+.klien-table thead th {
+    background: #214d83;
+    color: #ffffff;
+    font-weight: 700;
+    text-align: center;
+    padding: 16px 12px;
+    white-space: nowrap;
+}
+
+/* ISI */
+.klien-table tbody td {
+    padding: 18px 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   LEBAR KOLOM
+   ========================================================= */
+
+/* NO */
+.klien-table th:nth-child(1),
+.klien-table td:nth-child(1) {
+    width: 70px;
+}
+
+/* TANGGAL */
+.klien-table th:nth-child(2),
+.klien-table td:nth-child(2) {
+    width: 140px;
+}
+
+/* NAMA KLIEN */
+.klien-table th:nth-child(3),
+.klien-table td:nth-child(3) {
+    width: 220px;
+}
+
+/* NO IDENTITAS */
+.klien-table th:nth-child(4),
+.klien-table td:nth-child(4) {
+    width: 220px;
+}
+
+/* TELEPON */
+.klien-table th:nth-child(5),
+.klien-table td:nth-child(5) {
+    width: 180px;
+}
+
+/* JENIS LAYANAN */
+.klien-table th:nth-child(6),
+.klien-table td:nth-child(6) {
+    width: 180px;
+}
