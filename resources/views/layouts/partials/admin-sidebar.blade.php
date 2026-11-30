@@ -24,4 +24,9 @@
         <a href="{{ route($arsip) }}" class="{{ request()->routeIs($prefix ? 'ppat.arsip.*' : 'arsip*') ? 'active' : '' }}"><i class="fa-solid fa-box-archive"></i><span>Arsip Dokumen</span></a>
         <a href="{{ route($laporan) }}" class="{{ request()->routeIs($prefix ? 'ppat.laporan.*' : 'laporan*') ? 'active' : '' }}"><i class="fa-solid fa-file-lines"></i><span>Laporan</span></a>
     </nav>
+
+    <a href="{{ route($isPpat ? 'dashboard.notaris' : 'dashboard.ppat') }}" class="app-role-switch">
+        <i class="fa-solid fa-right-left"></i>
+        <span>Pindah ke {{ $isPpat ? 'Notaris' : 'PPAT' }}</span>
+    </a>
 </aside>

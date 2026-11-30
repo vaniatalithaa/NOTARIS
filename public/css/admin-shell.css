@@ -11,6 +11,8 @@
 .app-nav a i { width: 26px; text-align: center; font-size: 19px; }
 .app-nav a:hover { background: rgba(255,255,255,.1); transform: translateX(3px); }
 .app-nav a.active { background: #3d82c9; box-shadow: 0 6px 14px rgba(0,0,0,.14); }
+.app-role-switch { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 24px; padding: 13px 14px; border: 1px solid rgba(255,255,255,.34); border-radius: 12px; color: #fff; background: rgba(255,255,255,.1); font-size: 14px; font-weight: 700; text-decoration: none; transition: background .2s, transform .2s; }
+.app-role-switch:hover { color: #fff; background: rgba(255,255,255,.2); transform: translateY(-1px); }
 .app-main { min-height: 100vh; margin-left: 260px; }
 .app-topbar { display: flex; align-items: center; justify-content: space-between; min-height: 88px; padding: 20px 32px; }
 .app-sidebar-toggle { display: none; }
@@ -35,6 +37,11 @@
 .accounts-grid h2 { margin: 0 0 18px; color: #173c6b; font-size: 20px; }
 .accounts-grid form { display: grid; gap: 14px; }
 .accounts-grid .primary-action { margin-top: 6px; }
+.password-field { display: flex; align-items: center; width: 100%; min-height: 46px; overflow: hidden; border: 1px solid #d9e2ef; border-radius: 9px; background: #fff; box-sizing: border-box; }
+.form-card .password-field input { flex: 1; width: auto; min-width: 0; min-height: 44px; padding-right: 8px; border: 0; outline: 0; }
+.password-field:focus-within { border-color: #2f7fca; box-shadow: 0 0 0 3px rgba(47, 127, 202, .12); }
+.password-toggle { display: grid; flex: 0 0 44px; width: 44px; height: 44px; padding: 0; place-items: center; border: 0; background: transparent; color: #486989; cursor: pointer; }
+.password-toggle:hover { background: #edf5ff; color: #1f609f; }
 .account-success { margin: 0 0 20px; padding: 13px 15px; border-radius: 10px; background: #e9f8ef; color: #187443; font-weight: 700; }
 .account-error { display: block; margin-top: -9px; color: #d6304c; font-size: 12px; }
 .accounts-list { padding: 25px; }
@@ -87,11 +94,11 @@
 .search-field input { width: 100%; border: 0; outline: 0; font: inherit; }
 .table-scroll { overflow-x: auto; }
 .clean-table { width: 100%; min-width: 720px; border-collapse: collapse; }
-.clean-table th { padding: 16px 18px; background: #173f71; color: #fff; text-align: left; font-size: 14px; }
+.clean-table th { padding: 16px 18px; background: #173f71; color: #fff; text-align: center; font-size: 14px; }
 .clean-table th:first-child { border-radius: 12px 0 0 0; }.clean-table th:last-child { border-radius: 0 12px 0 0; }
-.clean-table td { padding: 16px 18px; border-bottom: 1px solid #eaf0f6; color: #344b66; font-size: 14px; }
+.clean-table td { padding: 16px 18px; border-bottom: 1px solid #eaf0f6; color: #344b66; font-size: 14px; text-align: center; }
 .clean-table tbody tr:hover { background: #f7faff; }.align-right { text-align: right !important; }.tag { padding: 6px 9px; border-radius: 99px; background: #eaf3ff; color: #286aab; font-weight: 700; font-size: 12px; }
-.table-actions { display: flex; justify-content: flex-end; gap: 8px; }.table-actions a, .table-actions button { display: grid; width: 34px; height: 34px; place-items: center; border: 0; border-radius: 7px; background: #edf5ff; color: #276cac; cursor: pointer; }.table-actions form { margin: 0; }.table-actions form button { background: #fff0f0; color: #d14d4d; }.empty-state { padding: 42px !important; text-align: center; color: #8493a5 !important; }.empty-state i { display: block; margin-bottom: 10px; font-size: 26px; }.flash-success { margin-bottom: 18px; padding: 12px 14px; border-radius: 9px; background: #eaf8f0; color: #21754a; }.flash-success i { margin-right: 8px; }
+.clean-table th:last-child { min-width: 154px; text-align: center !important; }.table-actions { min-width: 154px; text-align: center; }.table-actions-row { position: relative; width: 142px; height: 42px; margin: 0 auto; }.table-actions-row a, .table-actions-row form { position: absolute !important; top: 0 !important; width: 42px !important; height: 42px !important; margin: 0 !important; }.table-actions-row > a:nth-child(1) { left: 0; }.table-actions-row > a:nth-child(2) { left: 50px; }.table-actions-row > form { left: 100px; }.table-actions-row a, .table-actions-row button { display: grid; width: 42px; height: 42px; place-items: center; border: 0; border-radius: 8px; background: #edf5ff; color: #276cac; cursor: pointer; }.table-actions-row form > button { position: absolute !important; top: 0 !important; left: 0 !important; width: 42px !important; height: 42px !important; margin: 0 !important; padding: 0 !important; transform: none !important; }.table-actions-row form button { background: #fff0f0; color: #d14d4d; }.empty-state { padding: 42px !important; text-align: center; color: #8493a5 !important; }.empty-state i { display: block; margin-bottom: 10px; font-size: 26px; }.flash-success { margin-bottom: 18px; padding: 12px 14px; border-radius: 9px; background: #eaf8f0; color: #21754a; }.flash-success i { margin-right: 8px; }
 .app-notification { position: relative; }.app-notification-button { position: relative; width: 42px; height: 42px; border: 0; border-radius: 9px; background: transparent; color: #174a7c; font-size: 19px; cursor: pointer; }.app-notification-button:hover { background: #e8eef7; }.app-notification b { top: -5px; right: -4px; }.app-notification-panel { position: absolute; z-index: 2001; top: 49px; right: 0; width: min(340px, 85vw); overflow: hidden; padding: 10px; border: 1px solid #e4eaf2; border-radius: 12px; background: #fff; box-shadow: 0 12px 30px rgba(13, 45, 83, .18); }.app-notification-panel > strong { display: block; padding: 8px 10px; color: #173c6b; }.app-notification-panel a { display: flex; gap: 10px; padding: 10px; border-radius: 8px; color: #34516f; text-decoration: none; font-size: 13px; }.app-notification-panel a:hover { background: #f2f7fd; }.app-notification-panel a > i { width: 22px; color: #2f7fca; }.app-notification-panel small { display: block; margin-top: 3px; color: #8a9aab; }.app-notification-panel p { padding: 8px 10px; color: #8090a2; font-size: 13px; }
 
 /* Dashboard Notaris dan PPAT menggunakan kartu statistik yang dapat diklik. */

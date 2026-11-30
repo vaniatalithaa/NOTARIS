@@ -103,7 +103,7 @@
         <section class="app-main">
             <header class="app-topbar">
                 <button type="button" class="app-sidebar-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
-                    <i class="fa-solid fa-bars-staggered"></i>
+                    <i class="fa-solid fa-bars"></i>
                 </button>
                 <button type="button" class="app-menu-toggle" aria-label="Pilih dashboard" aria-expanded="false">
                     <i class="fa-solid fa-bars"></i>
@@ -156,8 +156,8 @@
     <div class="app-overlay" aria-hidden="true"></div>
 
     {{-- Diletakkan setelah CSS halaman supaya tampilan seluruh modul konsisten. --}}
-    <link rel="stylesheet" href="{{ asset('css/admin-shell.css') }}?v=1">
-    <link rel="stylesheet" href="{{ asset('css/responsive.css') }}?v=2">
+    <link rel="stylesheet" href="{{ asset('css/admin-shell.css') }}?v=11">
+    <link rel="stylesheet" href="{{ asset('css/responsive.css') }}?v=9">
 
 
     <!-- =====================================================

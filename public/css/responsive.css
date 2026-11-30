@@ -49,7 +49,9 @@ img { max-width: 100%; height: auto; }
     .app-main { margin-left: 0 !important; }
     .app-topbar { min-height: 64px; gap: 7px; padding: 10px 14px; }
     .app-sidebar-toggle { display: grid; flex: 0 0 42px; width: 42px; height: 42px; margin: 0; padding: 0; place-items: center; border: 0; border-radius: 9px; background: #e8eef7; color: #174a7c; font-size: 18px; cursor: pointer; }
-    .app-menu-toggle { flex: 0 0 42px; }
+    /* Sidebar sudah menjadi navigasi utama di ponsel; jangan tampilkan
+       tombol pemilih dashboard kedua yang bentuknya sama-sama hamburger. */
+    .app-menu-toggle, .app-dashboard-menu { display: none !important; }
     .app-dashboard-menu { top: 58px; left: 64px; width: min(220px, calc(100vw - 80px)); }
     .app-topbar-user { margin-left: auto; gap: 10px; }
     .app-account-button span, .app-account-chevron { display: none; }
@@ -79,4 +81,251 @@ img { max-width: 100%; height: auto; }
     .dashboard-panel header, .dashboard-activity-list { padding-left: 15px; padding-right: 15px; }
     .chart-bars { height: 155px; margin: 15px; padding-left: 12px; padding-right: 12px; }
     .app-notification-panel { width: min(340px, calc(100vw - 24px)); right: -45px; }
+}
+
+/*
+ * Perlindungan untuk modul lama. Beberapa halaman masih memuat stylesheet
+ * masing-masing dengan lebar/padding desktop; aturan ini selalu dimuat paling
+ * akhir lewat layout dan menjaga konten tetap berada di lebar viewport.
+ */
+.app-page,
+.app-page > *,
+.app-page main,
+.app-page section,
+.app-page article,
+.app-page [class$="-page"],
+.app-page [class$="-content"] { box-sizing: border-box; min-width: 0; }
+
+.app-page .table-responsive,
+.app-page .table-wrapper,
+.app-page .table-container,
+.app-page [class*="table-wrapper"],
+.app-page [class*="table-box"],
+.app-page [class*="table-container"] {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+}
+
+.app-page table { max-width: none; }
+.app-page input:not([type="checkbox"]):not([type="radio"]),
+.app-page select,
+.app-page textarea { box-sizing: border-box; max-width: 100%; }
+
+@media (max-width: 1100px) {
+    .app-page { padding-left: 24px; padding-right: 24px; }
+
+    .app-page [class*="toolbar"],
+    .app-page [class*="top-button"],
+    .app-page [class*="form-actions"],
+    .app-page [class*="action-bar"] {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .app-page { width: 100%; padding: 16px 14px 30px; }
+
+    /* Konten modul lama tidak boleh menyisakan ruang untuk sidebar lama. */
+    .app-page .surat-masuk-page,
+    .app-page .surat-keluar-page,
+    .app-page .data-klien-page,
+    .app-page .arsip-page,
+    .app-page .laporan-page,
+    .app-page .disposisi-page,
+    .app-page .ppat-suratmasuk,
+    .app-page .ppat-suratkeluar,
+    .app-page .ppat-klien,
+    .app-page .ppat-arsip { width: 100% !important; max-width: 100%; }
+
+    .app-page [class*="header"] h1,
+    .app-page [class*="title"] { overflow-wrap: anywhere; }
+
+    .app-page [class*="toolbar"],
+    .app-page [class*="top-button"],
+    .app-page [class*="form-actions"],
+    .app-page [class*="action-bar"],
+    .app-page [class*="search"] {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .app-page [class*="toolbar"],
+    .app-page [class*="form-actions"],
+    .app-page [class*="action-bar"] { align-items: stretch; }
+
+    .app-page [class*="toolbar"] > a,
+    .app-page [class*="toolbar"] > button,
+    .app-page [class*="top-button"] > a,
+    .app-page [class*="form-actions"] > a,
+    .app-page [class*="form-actions"] > button,
+    .app-page [class*="action-bar"] > a,
+    .app-page [class*="action-bar"] > button { justify-content: center; }
+
+    .app-page [class*="grid"],
+    .app-page [class*="cards"],
+    .app-page [class*="form-row"] { grid-template-columns: minmax(0, 1fr) !important; }
+
+    .app-page [class*="card"] { max-width: 100%; }
+    .app-page [class*="table-wrapper"],
+    .app-page [class*="table-box"],
+    .app-page [class*="table-container"] { margin-left: 0 !important; margin-right: 0 !important; }
+}
+
+@media (max-width: 480px) {
+    .app-topbar { padding-left: 10px; padding-right: 10px; }
+    .app-page { padding-left: 12px; padding-right: 12px; }
+    .app-page [class*="card"] { border-radius: 10px; }
+    .app-page [class*="toolbar"] > a,
+    .app-page [class*="toolbar"] > button,
+    .app-page [class*="top-button"] > a,
+    .app-page [class*="form-actions"] > a,
+    .app-page [class*="form-actions"] > button { width: 100%; }
+}
+
+/* Aksi form PPAT: konsisten dengan form Arsip Dokumen pada ponsel. */
+@media (max-width: 768px) {
+    .app-page .ppat-form-actions,
+    .app-page .ppat-sk-buttons,
+    .app-page .ppat-klien-create-actions {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 12px !important;
+        width: 100% !important;
+        margin-top: 28px !important;
+    }
+
+    .app-page .ppat-form-actions .ppat-btn-kembali,
+    .app-page .ppat-form-actions .ppat-btn-simpan,
+    .app-page .ppat-sk-buttons .ppat-sk-btn-cancel,
+    .app-page .ppat-sk-buttons .ppat-sk-btn-save,
+    .app-page .ppat-klien-create-actions .ppat-klien-btn-cancel,
+    .app-page .ppat-klien-create-actions .ppat-klien-btn-save {
+        display: flex !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        height: 64px !important;
+        min-height: 64px !important;
+        flex: 0 0 64px !important;
+        margin: 0 !important;
+        padding: 0 16px !important;
+        box-sizing: border-box !important;
+        border-radius: 12px !important;
+        font-size: 17px !important;
+        font-weight: 600 !important;
+        line-height: 1 !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .app-page .ppat-form-actions .ppat-btn-simpan,
+    .app-page .ppat-sk-buttons .ppat-sk-btn-save,
+    .app-page .ppat-klien-create-actions .ppat-klien-btn-save {
+        background: #285d91 !important;
+        color: #fff !important;
+    }
+}
+
+/* Standar tombol formulir mobile untuk seluruh modul Notaris dan PPAT.
+   Mengikuti tampilan Arsip Dokumen: kembali di atas, simpan biru di bawah. */
+@media (max-width: 768px) {
+    /* Header daftar Surat Keluar Notaris: hindari judul menyempit per huruf. */
+    .app-page .suratkeluar-card-header {
+        flex-direction: column !important;
+        align-items: stretch !important;
+    }
+
+    .app-page .suratkeluar-card-header > div { min-width: 0 !important; }
+    .app-page .btn-tambah-suratkeluar { width: 100% !important; }
+
+    .app-page .form-actions {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 12px !important;
+        margin-top: 28px !important;
+    }
+
+    .app-page .form-actions .secondary-action {
+        height: 56px;
+        background: #8a99a8;
+        color: #fff;
+    }
+
+    .app-page .form-actions .primary-action {
+        height: 56px;
+        background: #285d91;
+        color: #fff;
+    }
+
+    .app-page .arsip-form-actions,
+    .app-page .sk-form-actions,
+    .app-page .suratkeluar-form-actions,
+    .app-page .edit-button-box,
+    .app-page .create-button-box,
+    .app-page .ppat-edit-actions,
+    .app-page .ppat-klien-edit-actions,
+    .app-page .ppat-suratkeluar-edit-actions,
+    .app-page .ppat-sk-edit-buttons {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 12px !important;
+        width: 100% !important;
+        margin-top: 28px !important;
+    }
+
+    .app-page .arsip-form-actions > a,
+    .app-page .arsip-form-actions > button,
+    .app-page .sk-form-actions > a,
+    .app-page .sk-form-actions > button,
+    .app-page .suratkeluar-form-actions > a,
+    .app-page .suratkeluar-form-actions > button,
+    .app-page .edit-button-box > a,
+    .app-page .edit-button-box > button,
+    .app-page .create-button-box > a,
+    .app-page .create-button-box > button,
+    .app-page .ppat-edit-actions > a,
+    .app-page .ppat-edit-actions > button,
+    .app-page .ppat-klien-edit-actions > a,
+    .app-page .ppat-klien-edit-actions > button,
+    .app-page .ppat-suratkeluar-edit-actions > a,
+    .app-page .ppat-suratkeluar-edit-actions > button,
+    .app-page .ppat-sk-edit-buttons > a,
+    .app-page .ppat-sk-edit-buttons > button {
+        width: 100% !important;
+        min-width: 0 !important;
+        height: 64px !important;
+        min-height: 64px !important;
+        flex: 0 0 64px !important;
+        margin: 0 !important;
+        padding: 0 16px !important;
+        box-sizing: border-box !important;
+        border-radius: 12px !important;
+        font-size: 17px !important;
+        font-weight: 600 !important;
+        line-height: 1 !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .app-page .arsip-form-actions > button[type="submit"],
+    .app-page .sk-form-actions > button[type="submit"],
+    .app-page .suratkeluar-form-actions > button[type="submit"],
+    .app-page .edit-button-box > button[type="submit"],
+    .app-page .create-button-box > button[type="submit"],
+    .app-page .ppat-edit-actions > button[type="submit"],
+    .app-page .ppat-klien-edit-actions > button[type="submit"],
+    .app-page .ppat-suratkeluar-edit-actions > button[type="submit"],
+    .app-page .ppat-sk-edit-buttons > button[type="submit"] {
+        background: #285d91 !important;
+        color: #fff !important;
+    }
+
+    .app-page :is(.arsip-form-actions, .sk-form-actions, .suratkeluar-form-actions, .edit-button-box, .create-button-box, .ppat-edit-actions, .ppat-klien-edit-actions, .ppat-suratkeluar-edit-actions, .ppat-sk-edit-buttons) > a {
+        background: #8a99a8 !important;
+        color: #fff !important;
+    }
 }

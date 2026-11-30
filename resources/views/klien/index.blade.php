@@ -2,15 +2,17 @@
 
 @section('content')
 
-<div class="klien-wrapper">
+<link rel="stylesheet" href="{{ asset('css/ppat-klien.css') }}">
+
+<div class="ppat-klien-wrapper">
 
     {{-- SIDEBAR --}}
-    <aside class="klien-sidebar">
+    <aside class="ppat-klien-sidebar">
 
-        <div class="klien-sidebar-header">
+        <div class="ppat-klien-sidebar-header">
 
             {{-- LOGO --}}
-            <div class="klien-logo-box">
+            <div class="ppat-klien-logo-box">
                 <img src="{{ asset('images/logo.png') }}" alt="Logo">
             </div>
 
@@ -30,7 +32,7 @@
 
 
         {{-- MENU SIDEBAR --}}
-        <nav class="klien-menu">
+        <nav class="ppat-klien-menu">
 
             <a href="{{ route('dashboard.notaris') }}">
                 <i class="fa-solid fa-house"></i>
@@ -69,10 +71,10 @@
 
 
     {{-- CONTENT --}}
-    <main class="klien-content">
+    <main class="ppat-klien-content">
 
         {{-- HEADER --}}
-        <div class="klien-page-header">
+        <div class="ppat-klien-page-header">
 
             <h1>Data Klien</h1>
 
@@ -84,7 +86,7 @@
 
 
         {{-- SEARCH --}}
-        <div class="klien-search">
+        <div class="ppat-klien-search">
 
             <i class="fa-solid fa-magnifying-glass"></i>
 
@@ -98,9 +100,9 @@
 
 
         {{-- DAFTAR KLIEN --}}
-        <div class="klien-main-card">
+        <div class="ppat-klien-main-card">
 
-            <div class="klien-card-header">
+            <div class="ppat-klien-card-header">
 
                 <div>
                     <h2>Daftar Klien</h2>
@@ -114,7 +116,7 @@
                 {{-- BUTTON TAMBAH KLIEN --}}
                 <a
                     href="{{ route('klien.create') }}"
-                    class="btn-tambah-klien"
+                    class="ppat-klien-btn-tambah"
                 >
                     <i class="fa-solid fa-plus"></i>
                     Tambah Klien
@@ -124,9 +126,9 @@
 
 
             {{-- TABEL KLIEN --}}
-            <div class="klien-table-wrapper">
+            <div class="ppat-klien-table-wrapper">
 
-                <table class="klien-table">
+                <table class="ppat-klien-table">
 
                     <thead>
 
